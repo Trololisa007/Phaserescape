@@ -16,9 +16,13 @@
             "type": "Image",
             "id": "76c97f25-d950-46b0-b211-0f3661322306",
             "label": "rampMid",
+            "scope": "NESTED_PREFAB",
             "components": [
                 "MouseJointListener"
             ],
+            "hitArea.shape": "RECTANGLE",
+            "hitArea.width": 146,
+            "hitArea.height": 25,
             "texture": {
                 "key": "rampMid"
             },
@@ -53,5 +57,29 @@
         "url": "https://phaser.io/editor",
         "contentType": "phasereditor2d.core.scene.SceneContentType",
         "version": 5
-    }
+    },
+    "prefabProperties": [
+        {
+            "name": "jointBody",
+            "label": "Joint Body",
+            "tooltip": "",
+            "defValue": "",
+            "customDefinition": false,
+            "type": {
+                "id": "object-var",
+                "expressionType": "Phaser.GameObjects.GameObject"
+            }
+        },
+        {
+            "name": "jointShape",
+            "label": "Joint Shape",
+            "tooltip": "",
+            "defValue": "",
+            "customDefinition": false,
+            "type": {
+                "id": "object-var",
+                "expressionType": "Phaser.GameObjects.GameObject"
+            }
+        }
+    ]
 }

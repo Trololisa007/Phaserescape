@@ -16,6 +16,13 @@
             "type": "Image",
             "id": "c53c4c26-8f22-42c1-8ea6-07e0b34644a7",
             "label": "ball",
+            "components": [
+                "MouseJointListener"
+            ],
+            "hitArea.shape": "CIRCLE",
+            "hitArea.x": 64.5,
+            "hitArea.y": 65,
+            "hitArea.radius": 64.5,
             "texture": {
                 "key": "ball"
             },
@@ -23,7 +30,7 @@
                 {
                     "type": "b2Body",
                     "id": "3b1ec2cf-9e93-492a-b421-c58f13a6a7eb",
-                    "label": "ball",
+                    "label": "body",
                     "scope": "CLASS",
                     "_type": 2,
                     "sleepThreshold": -1,

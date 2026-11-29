@@ -15,6 +15,9 @@ import { b2Filter } from "../box2d/PhaserBox2D.js";
 import { pxm } from "../box2d/PhaserBox2D.js";
 import { b2MakeBox } from "../box2d/PhaserBox2D.js";
 /* START-USER-IMPORTS */
+import { b2DefaultRevoluteJointDef } from "../box2d/PhaserBox2D.js";
+import { b2CreateRevoluteJoint } from "../box2d/PhaserBox2D.js";
+
 /* END-USER-IMPORTS */
 
 export default class Ramp extends Phaser.GameObjects.Image {
@@ -22,6 +25,7 @@ export default class Ramp extends Phaser.GameObjects.Image {
 	constructor(scene, x, y, texture, frame, xargs) {
 		super(scene, x ?? 0, y ?? 0, texture || "rampMid", frame);
 
+		this.setInteractive(new Phaser.Geom.Rectangle(0, 0, 146, 25), Phaser.Geom.Rectangle.Contains);
 		this.scaleX = 1.0749031453417137;
 		this.scaleY = 1.0433343833098792;
 
@@ -53,7 +57,8 @@ export default class Ramp extends Phaser.GameObjects.Image {
 		this.body = body;
 
 		/* START-USER-CTR-CODE */
-		// Write your code here.
+		this.scene.events.once("scene-awake", this.createJoint, this);
+		
 		/* END-USER-CTR-CODE */
 	}
 
@@ -61,10 +66,33 @@ export default class Ramp extends Phaser.GameObjects.Image {
 	shape;
 	/** @type {b2BodyId} */
 	body;
+	/** @type {Phaser.GameObjects.GameObject} */
+	jointBody;
+	/** @type {Phaser.GameObjects.GameObject} */
+	jointShape;
 
 	/* START-USER-CODE */
 
 	// Write your code here.
+
+	createJoint() {
+		/* START-USER-CTR-CODE */
+		const jointDef = b2DefaultRevoluteJointDef();
+		jointDef.bodyIdA = this.body;
+		jointDef.bodyIdB = this.jointBody;
+		jointDef.localAnchorA = { x: .95, y: 0 };
+		jointDef.localAnchorB = { x: 0, y: 0 };
+		// jointDef.collideConnected = false;
+		jointDef.maxMotorTorque = 2000
+		jointDef.enableMotor = true
+		jointDef.hertz = 60
+		jointDef.dampingRatio=1
+		// jointDef.enableSpring = true
+		const jointId = b2CreateRevoluteJoint(this.scene.worldId, jointDef)
+		this.jointId = jointId
+
+		/* END-USER-CTR-CODE */
+	}
 
 	/* END-USER-CODE */
 }

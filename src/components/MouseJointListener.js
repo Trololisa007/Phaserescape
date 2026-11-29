@@ -4,7 +4,22 @@
 /* START OF COMPILED CODE */
 
 /* START-USER-IMPORTS */
-import { b2Body_Disable, b2Body_Enable, b2Body_GetPosition, b2Body_GetShapeCount, b2Body_GetShapes, b2Body_GetTransform, b2Body_SetAwake, b2Body_SetTransform, b2BodyId, b2MakeBox, b2Shape_GetFilter, b2Shape_SetFilter, b2ShapeId, b2World_SetCustomFilterCallback, WorldStep, b2Vec2, b2Body_SetAngularVelocity, b2Body_GetAngularVelocity } from "../box2d/PhaserBox2D.js";
+import { b2Body_Disable, b2Body_Enable, b2Body_GetPosition, b2Body_GetShapeCount, b2Body_GetShapes, b2Body_GetTransform, b2Body_SetAwake, b2Body_SetTransform, b2BodyId, b2MakeBox, b2Shape_GetFilter, b2Shape_SetFilter, b2ShapeId, b2World_SetCustomFilterCallback, WorldStep, b2Vec2, b2Body_SetAngularVelocity, b2Body_GetAngularVelocity, b2Body_SetFixedRotation, b2Body_SetLinearDamping, b2Body_SetAngularDamping, b2Shape_GetAABB, b2DestroyBody, b2Rot } from "../box2d/PhaserBox2D.js";
+import { b2CreatePolygonShape } from "../box2d/PhaserBox2D.js";
+// import { b2MakeBox } from "../box2d/PhaserBox2D.js";
+import { b2DefaultShapeDef } from "../box2d/PhaserBox2D.js";
+import { pxm} from "../box2d/PhaserBox2D.js";
+import { b2Body_SetType } from "../box2d/PhaserBox2D.js";
+import { b2BodyType } from "../box2d/PhaserBox2D.js";
+import { CreateMouseJoint } from "../box2d/PhaserBox2D.js";
+import { b2Joint_IsValid } from "../box2d/PhaserBox2D.js";
+import { b2MouseJoint_SetTarget } from "../box2d/PhaserBox2D.js";
+import { pxmVec2 } from "../box2d/PhaserBox2D.js";
+import { CreateCircle } from "../box2d/PhaserBox2D.js";
+import { STATIC } from "../box2d/PhaserBox2D.js";
+import { b2DestroyJoint } from "../box2d/PhaserBox2D.js";
+// import { b2Rot } from "../box2d/PhaserBox2D.js";
+
 
 /* END-USER-IMPORTS */
 
@@ -16,9 +31,8 @@ export default class MouseJointListener {
         
 		/* START-USER-CTR-CODE */
 		this.gameObject.scene.events.once("scene-awake", this.createListeners, this);
-		this.storedFilterData = null
-        this.ignoredPairs = new Set();
-        
+		const mouseBody = CreateCircle({ worldId: this.gameObject.scene.worldId, type: STATIC, radius: 0.3});
+        this.mouseBody = mouseBody
 		/* END-USER-CTR-CODE */
 	}
 
@@ -30,8 +44,55 @@ export default class MouseJointListener {
     
 	/* START-USER-CODE */
 	createListeners() {
-        this.gameObject.scene.input.on("pointerdown", this.createMouseListener, this.gameObject)
-        
+        // this.gameObject.scene.input.on("pointerdown", this.createMouseListener, this.gameObject)
+        let mouseJoint = null;
+
+        this.gameObject.on('pointerdown', pointer => {
+            mouseJoint = CreateMouseJoint({ worldId: this.gameObject.scene.worldId,
+                bodyIdA: this.mouseBody.bodyId,
+                bodyIdB: this.gameObject.body,
+                collideConnected: false,
+                maxForce: 10300,
+                hertz: 100,
+                dampingRatio: 0.9,
+                target: pxmVec2(pointer.worldX, -pointer.worldY)
+            });
+
+            console.log('created', mouseJoint.jointId);
+        })
+
+        this.gameObject.scene.input.on('pointermove', pointer => {
+
+            if (mouseJoint && b2Joint_IsValid(mouseJoint.jointId))
+            {
+                const xf = b2Body_GetTransform(this.mouseBody.bodyId);
+
+                //  Optional, but a much better 'feel'
+                b2Body_SetTransform(this.mouseBody.bodyId, pxmVec2(pointer.worldX, -pointer.worldY), xf.q);
+
+                b2MouseJoint_SetTarget(mouseJoint.jointId, pxmVec2(pointer.worldX, -pointer.worldY));
+
+                // var bodyCenterDiff = new b2Vec2(Math.abs(Main.instance.mouseX / Simulation.WORLD_RATIO - this.__targetFixture.GetBody().GetWorldCenter().x),Math.abs(Main.instance.mouseY / Simulation.WORLD_RATIO - this.__targetFixture.GetBody().GetWorldCenter().y));
+                // bodyCenterDiff.x /= (b2Shape_GetAABB(this.shape).GetExtents().x + this.__targetFixture.GetAABB().GetExtents().y) / 2;
+                // bodyCenterDiff.y /= (this.__targetFixture.GetAABB().GetExtents().x + this.__targetFixture.GetAABB().GetExtents().y) / 2;
+
+                // this.__targetFixture.GetBody().SetLinearDamping(bodyCenterDiff.LengthSquared() * 100);
+                // this.__targetFixture.GetBody().SetAngularDamping(100 - bodyCenterDiff.Length() * 2);
+            }
+
+        });
+
+        this.gameObject.scene.input.on('pointerup', pointer => {
+
+            if (mouseJoint)
+            {
+                b2DestroyJoint(mouseJoint.jointId);
+                b2Body_SetTransform(this.mouseBody.bodyId, new b2Vec2(0,0), new b2Rot(0,0))
+                mouseJoint = null;
+                console.log('destroyed');
+            }
+
+        });
         
 	}
 
@@ -47,24 +108,44 @@ export default class MouseJointListener {
         
         
         var newfilter = this.storedFilterData
-        newfilter.maskBits -= 2 // xor with puffle collision category 4294967295 4294967293
+        const intMask = newfilter.maskBits ^ 0x2 // xor with puffle collision category 4294967295 4294967293
+        newfilter.maskBits = intMask >>> 0 // convert back to unsigned int
         b2Shape_SetFilter(this.shape, newfilter)
-        b2Body_SetTransform(this.body, new b2Vec2(0,0), this.storedBodyCoords.q)
-        WorldStep({ worldId: this.scene.worldId, deltaTime: 1 });
-        // b2Body_SetTransform(this.body, this.storedBodyCoords.p, this.storedBodyCoords.q)
+        const oldx = this.x
+        const oldy = this.y
+        // b2Body_SetTransform(this.body, new b2Vec2(0,0), this.storedBodyCoords.q)
+        this.x = oldx
+        this.y=oldy
+        // WorldStep({ worldId: this.scene.worldId, deltaTime: 1 });
+        b2Body_SetTransform(this.body, this.storedBodyCoords.p, this.storedBodyCoords.q)
         console.log(this.storedBodyCoords)
-
+        // b2Body_Disable(this.body)
+        // b2Body_SetType(this.body, b2BodyType.b2_staticBody)
+        b2Shape_SetFilter(this.shape, newfilter)
+        
         // restore ball and object posititon
         b2Body_SetTransform(this.body, new b2Vec2(pos.x,pos.y), this.storedBodyCoords.q)
-        b2Body_SetTransform(puffle, new b2Vec2(ball_pos.x, ball_pos.y))
-        // b2Body_SetAngularVelocity(puffle, ballW)
+        // b2Body_SetTransform(puffle, new b2Vec2(ball_pos.x, ball_pos.y))
+        // // b2Body_SetAngularVelocity(puffle, ballW)
 
-        // _loc2_ = new b2FilterData();
-		// _loc2_.maskBits = ~Simulation.CATEGORY_DYNAMIC;
-		// _loc2_.categoryBits = this.__storedFilterData.categoryBits;
-		// this.__targetFixture.SetFilterData(_loc2_);
-		// // this.__targetFixture.GetBody().SetActive(true);
-		console.log("mouse down")
+
+
+        
+        // var bodyCenter = new b2Vec2(Math.abs(Main.instance.mouseX / Simulation.WORLD_RATIO - this.__targetFixture.GetBody().GetWorldCenter().x),Math.abs(Main.instance.mouseY / Simulation.WORLD_RATIO - this.__targetFixture.GetBody().GetWorldCenter().y));
+        // bodyCenter.x /= (b2Shape_GetAABB(this.shape).GetExtents().x + this.__targetFixture.GetAABB().GetExtents().y) / 2;
+        // bodyCenter.y /= (this.__targetFixture.GetAABB().GetExtents().x + this.__targetFixture.GetAABB().GetExtents().y) / 2;
+        // this.__targetFixture.GetBody().SetLinearDamping(bodyCenter.LengthSquared() * 100);
+        // this.__targetFixture.GetBody().SetAngularDamping(100 - bodyCenter.Length() * 2);
+        // _loc4_ = new b2MouseJointDef();
+        // _loc4_.bodyA = Simulation.instance.world.GetGroundBody();
+        // _loc4_.bodyB = this.__targetFixture.GetBody();
+        // _loc4_.target.Set(Main.instance.mouseX / Simulation.WORLD_RATIO,Main.instance.mouseY / Simulation.WORLD_RATIO);
+        // _loc4_.maxForce = BASE_MOUSE_FORCE;
+        // _loc4_.frequencyHz = 100;
+        // this.__mouseJoint = Simulation.instance.world.CreateJoint(_loc4_) as b2MouseJoint;
+        // this.__mouseJoint.SetUserData(new JointUserData(false));
+
+		// console.log("mouse down")
 	}
 
 

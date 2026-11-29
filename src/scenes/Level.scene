@@ -2,6 +2,7 @@
     "id": "01aefa93-6044-4159-8358-7e91310aa05f",
     "sceneType": "SCENE",
     "settings": {
+        "snapEnabled": true,
         "snapWidth": 176,
         "snapHeight": 64,
         "exportClass": true,
@@ -13,7 +14,6 @@
         "borderWidth": 1520,
         "borderHeight": 960,
         "box2dGenerateWorldCode": true,
-        "box2dSceneGenerateDebugCode": true,
         "box2dWorld_scale": 65,
         "box2dWorld_contactHertz": 60,
         "box2dWorld_contactDampingRatio": 0,
@@ -361,14 +361,18 @@
         },
         {
             "prefabId": "aa7523d6-3259-4571-a8f3-3ab56ba2972b",
-            "id": "53f24536-846a-4353-b1c2-be2ae3deb0e8",
+            "id": "0cd1ffdd-83c6-479d-a33d-379df8e1a4e8",
             "unlock": [
                 "x",
-                "y"
+                "y",
+                "joint",
+                "jointBody"
             ],
-            "label": "rampMid",
-            "x": 320,
-            "y": 240
+            "label": "ramp",
+            "scope": "CLASS",
+            "jointBody": "body",
+            "x": 561,
+            "y": 808
         },
         {
             "type": "Image",
@@ -464,6 +468,38 @@
             "displayName": "oberry2",
             "x": 64,
             "y": 526
+        },
+        {
+            "type": "Ellipse",
+            "id": "501a9ea1-f2cd-407c-868e-a0d3f7b68024",
+            "label": "joint",
+            "x": 632,
+            "y": 809,
+            "scaleX": 0.11252039644799927,
+            "scaleY": 0.11252039644799927,
+            "visible": false,
+            "isFilled": true,
+            "width": 128,
+            "height": 128,
+            "list": [
+                {
+                    "type": "b2Body",
+                    "id": "90a85e19-e9a5-46ff-98a2-5bab99e5cc05",
+                    "label": "body",
+                    "scope": "CLASS",
+                    "positionX": 632,
+                    "positionY": -809,
+                    "list": [
+                        {
+                            "type": "b2CircleShape",
+                            "id": "7344c397-5dc2-4d27-ac80-125f39c9926f",
+                            "label": "shape",
+                            "scope": "CLASS",
+                            "radius": 4
+                        }
+                    ]
+                }
+            ]
         }
     ],
     "plainObjects": [],

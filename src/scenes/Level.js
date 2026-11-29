@@ -6,16 +6,23 @@
 import { CreateWorld } from "../box2d/PhaserBox2D.js";
 import { SetWorldScale } from "../box2d/PhaserBox2D.js";
 import { b2DefaultWorldDef } from "../box2d/PhaserBox2D.js";
-import { PhaserDebugDraw } from "../box2d/PhaserDebugDraw.js";
 import Ground from "./Ground.js";
 import Ramp from "./Ramp.js";
 import Gate from "./Gate.js";
 import Puffle from "./Puffle.js";
 import oberrySingular from "./oberrySingular.js";
 import key from "./key.js";
+import { b2CreateBody } from "../box2d/PhaserBox2D.js";
+import { b2DefaultBodyDef } from "../box2d/PhaserBox2D.js";
+import { pxmVec2 } from "../box2d/PhaserBox2D.js";
+import { AddSpriteToWorld } from "../box2d/PhaserBox2D.js";
+import { b2CreateCircleShape } from "../box2d/PhaserBox2D.js";
+import { b2DefaultShapeDef } from "../box2d/PhaserBox2D.js";
+import { b2Circle } from "../box2d/PhaserBox2D.js";
+import { pxm } from "../box2d/PhaserBox2D.js";
+import { b2Vec2 } from "../box2d/PhaserBox2D.js";
 import { WorldStep } from "../box2d/PhaserBox2D.js";
 import { UpdateWorldSprites } from "../box2d/PhaserBox2D.js";
-import { b2World_Draw } from "../box2d/PhaserBox2D.js";
 import { b2WorldId } from "../box2d/PhaserBox2D.js";
 /* START-USER-IMPORTS */
 // import { b2DefaultWorldDef } from "../box2d/PhaserBox2D.js";
@@ -146,9 +153,9 @@ export default class Level extends Phaser.Scene {
 		const rampMid_1 = this.add.image(441, 842, "rampMid");
 		rampMid_1.angle = -34;
 
-		// rampMid
-		const rampMid = new Ramp(this, 320, 240);
-		this.add.existing(rampMid);
+		// ramp
+		const ramp = new Ramp(this, 561, 808);
+		this.add.existing(ramp);
 
 		// symbol_3
 		const symbol_3 = this.add.image(686, 842, "Symbol 3");
@@ -184,9 +191,26 @@ export default class Level extends Phaser.Scene {
 		const oberry2 = new oberrySingular(this, 64, 526);
 		this.add.existing(oberry2);
 
-		// Box2D debug graphics
-		this.debugGraphics = this.add.graphics();
-		this.debugDraw = new PhaserDebugDraw(this.debugGraphics, this.game.scale.width, this.game.scale.height, 65);
+		// joint
+		const joint = this.add.ellipse(632, 809, 128, 128);
+		joint.scaleX = 0.11252039644799927;
+		joint.scaleY = 0.11252039644799927;
+		joint.visible = false;
+		joint.isFilled = true;
+
+		// body
+		const body = b2CreateBody(this.worldId, { 
+			...b2DefaultBodyDef(), 
+			position: pxmVec2(632, -809)
+		});
+
+		// add body to joint
+		AddSpriteToWorld(this.worldId, joint, { bodyId: body });
+
+		// shape
+		const shape = b2CreateCircleShape(body, { 
+			...b2DefaultShapeDef()
+		}, new b2Circle(new b2Vec2(pxm(0), pxm(0)), pxm(4)));
 
 		// ground_3 (prefab fields)
 		ground_3.material = "wall";
@@ -194,10 +218,16 @@ export default class Level extends Phaser.Scene {
 		// ground_4 (prefab fields)
 		ground_4.material = "wall";
 
+		// ramp (prefab fields)
+		ramp.jointBody = body;
+
 		// puffle (prefab fields)
 		puffle.scale = 0.8;
 
+		this.ramp = ramp;
 		this.puffle = puffle;
+		this.shape = shape;
+		this.body = body;
 
 		this.events.emit("scene-awake");
 	}
@@ -206,16 +236,18 @@ export default class Level extends Phaser.Scene {
 
 		WorldStep({ worldId: this.worldId, deltaTime: delta });
 		UpdateWorldSprites(this.worldId);
-		this.debugGraphics.clear();
-		b2World_Draw(this.worldId, this.debugDraw);
 	}
 
+	/** @type {Ramp} */
+	ramp;
 	/** @type {Puffle} */
 	puffle;
+	/** @type {b2ShapeId} */
+	shape;
+	/** @type {b2BodyId} */
+	body;
 	/** @type {b2WorldId} */
 	worldId;
-	/** @type {Phaser.GameObjects.Graphics} */
-	debugGraphics;
 
 	/* START-USER-CODE */
 
