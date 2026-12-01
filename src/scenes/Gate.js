@@ -49,7 +49,7 @@ export default class Gate extends Phaser.GameObjects.Sprite {
 		this.physicsBody = physicsBody;
 
 		/* START-USER-CTR-CODE */
-		this.scene.events.on("open-door",this.openDoor,this)
+		
 		/* END-USER-CTR-CODE */
 	}
 
@@ -57,6 +57,9 @@ export default class Gate extends Phaser.GameObjects.Sprite {
 	physicsBody;
 
 	/* START-USER-CODE */
+	start() {
+		this.scene.events.on("open-door",this.openDoor,this)
+	}
 
 	openDoor() {
 		this.play({"key":"gate","frameRate":90,"repeat":0})

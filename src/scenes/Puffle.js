@@ -86,7 +86,6 @@ export default class Puffle extends Phaser.GameObjects.Image {
 		});
 		this.updateScale()
 
-
 		/* END-USER-CTR-CODE */
 	}
 

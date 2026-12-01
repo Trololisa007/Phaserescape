@@ -8,6 +8,46 @@
             "gameObjectType": "SpineGameObject",
             "generateGameObjectField": true,
             "properties": []
+        },
+        {
+            "name": "ButtonAnimator",
+            "displayName": "",
+            "objectDisplayFormat": "",
+            "baseClass": "UserComponent",
+            "gameObjectType": "Phaser.GameObjects.Image",
+            "generateGameObjectField": true,
+            "properties": [
+                {
+                    "name": "texOver",
+                    "label": "Texture Over",
+                    "tooltip": "Sprite that should show when the mouse is hovered over the button",
+                    "defValue": "",
+                    "customDefinition": false,
+                    "type": {
+                        "id": "asset-key"
+                    }
+                },
+                {
+                    "name": "texOut",
+                    "label": "Texture Out",
+                    "tooltip": "Default texture for button",
+                    "defValue": "",
+                    "customDefinition": false,
+                    "type": {
+                        "id": "asset-key"
+                    }
+                },
+                {
+                    "name": "texOn",
+                    "label": "Texture On",
+                    "tooltip": "texture that should appear when you click a button",
+                    "defValue": "",
+                    "customDefinition": false,
+                    "type": {
+                        "id": "asset-key"
+                    }
+                }
+            ]
         }
     ],
     "meta": {

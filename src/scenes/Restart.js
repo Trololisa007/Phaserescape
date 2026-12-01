@@ -3,6 +3,7 @@
 
 /* START OF COMPILED CODE */
 
+import ButtonAnimator from "../components/ButtonAnimator.js";
 /* START-USER-IMPORTS */
 /* END-USER-IMPORTS */
 
@@ -12,12 +13,14 @@ export default class Restart extends Phaser.GameObjects.Container {
 		super(scene, x ?? 0, y ?? 0);
 
 		// restart
-		const restart = scene.add.rectangle(0, 0, 128, 128);
-		restart.setInteractive(new Phaser.Geom.Rectangle(0, 0, 128, 128), Phaser.Geom.Rectangle.Contains);
-		restart.scaleX = 0.29428992166179047;
-		restart.scaleY = 0.29428992166179047;
-		restart.isFilled = true;
+		const restart = scene.add.image(0, 0, "pauseMenu", "restartOut.png");
 		this.add(restart);
+
+		// restart (components)
+		const restartButtonAnimator = new ButtonAnimator(restart);
+		restartButtonAnimator.texOver = "restartOver.png";
+		restartButtonAnimator.texOut = "restartOut.png";
+		restartButtonAnimator.texOn = "restartOn.png";
 
 		this.restart = restart;
 
@@ -26,7 +29,7 @@ export default class Restart extends Phaser.GameObjects.Container {
 		/* END-USER-CTR-CODE */
 	}
 
-	/** @type {Phaser.GameObjects.Rectangle} */
+	/** @type {Phaser.GameObjects.Image} */
 	restart;
 
 	/* START-USER-CODE */

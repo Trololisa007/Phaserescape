@@ -18,18 +18,20 @@
             "label": "container_1",
             "list": [
                 {
-                    "type": "Rectangle",
-                    "id": "8e369ce5-c853-4c98-b67e-ea7cece49edd",
+                    "type": "Image",
+                    "id": "73503f9f-a6f5-4154-bfd2-fd65335213e6",
                     "label": "restart",
                     "scope": "CLASS",
-                    "hitArea.shape": "RECTANGLE",
-                    "hitArea.width": 128,
-                    "hitArea.height": 128,
-                    "scaleX": 0.29428992166179047,
-                    "scaleY": 0.29428992166179047,
-                    "isFilled": true,
-                    "width": 128,
-                    "height": 128
+                    "components": [
+                        "ButtonAnimator"
+                    ],
+                    "ButtonAnimator.texOver": "restartOver.png",
+                    "ButtonAnimator.texOut": "restartOut.png",
+                    "ButtonAnimator.texOn": "restartOn.png",
+                    "texture": {
+                        "key": "pauseMenu",
+                        "frame": "restartOut.png"
+                    }
                 }
             ]
         }

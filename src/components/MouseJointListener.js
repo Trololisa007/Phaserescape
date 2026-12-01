@@ -28,7 +28,7 @@ export default class MouseJointListener {
 	constructor(gameObject) {
 		this.gameObject = gameObject;
 		gameObject["__MouseJointListener"] = this;
-        
+
 		/* START-USER-CTR-CODE */
 		this.gameObject.scene.events.once("scene-awake", this.createListeners, this);
 		const mouseBody = CreateCircle({ worldId: this.gameObject.scene.worldId, type: STATIC, radius: 0.3});
@@ -38,10 +38,10 @@ export default class MouseJointListener {
 
 	/** @returns {MouseJointListener} */
 	static getComponent(gameObject) {
-        return gameObject["__MouseJointListener"];
+		return gameObject["__MouseJointListener"];
 	}
-    
-    
+
+
 	/* START-USER-CODE */
 	createListeners() {
         // this.gameObject.scene.input.on("pointerdown", this.createMouseListener, this.gameObject)
@@ -60,18 +60,18 @@ export default class MouseJointListener {
             this.gameObject.setAlpha(0.5)
             console.log('created', mouseJoint.jointId);
         })
-        
+
         this.gameObject.scene.input.on('pointermove', pointer => {
-            
+
             if (mouseJoint && b2Joint_IsValid(mouseJoint.jointId))
                 {
                     const xf = b2Body_GetTransform(this.mouseBody.bodyId);
-                    
+
                     //  Optional, but a much better 'feel'
                     b2Body_SetTransform(this.mouseBody.bodyId, pxmVec2(pointer.worldX, -pointer.worldY), xf.q);
-                    
+
                     b2MouseJoint_SetTarget(mouseJoint.jointId, pxmVec2(pointer.worldX, -pointer.worldY));
-                    
+
                 // var bodyCenterDiff = new b2Vec2(Math.abs(Main.instance.mouseX / Simulation.WORLD_RATIO - this.__targetFixture.GetBody().GetWorldCenter().x),Math.abs(Main.instance.mouseY / Simulation.WORLD_RATIO - this.__targetFixture.GetBody().GetWorldCenter().y));
                 // bodyCenterDiff.x /= (b2Shape_GetAABB(this.shape).GetExtents().x + this.__targetFixture.GetAABB().GetExtents().y) / 2;
                 // bodyCenterDiff.y /= (this.__targetFixture.GetAABB().GetExtents().x + this.__targetFixture.GetAABB().GetExtents().y) / 2;
@@ -81,9 +81,9 @@ export default class MouseJointListener {
             }
 
         });
-        
+
         this.gameObject.scene.input.on('pointerup', pointer => {
-            
+
             if (mouseJoint)
             {
                 b2DestroyJoint(mouseJoint.jointId);
@@ -94,7 +94,7 @@ export default class MouseJointListener {
             }
 
         });
-        
+
 	}
 
 	createMouseListener() {
@@ -106,8 +106,8 @@ export default class MouseJointListener {
         const puffle = this.scene.puffle.ball
         const ball_pos = b2Body_GetPosition(puffle)
         // const ballW = b2Body_GetAngularVelocity(puffle)
-        
-        
+
+
         var newfilter = this.storedFilterData
         const intMask = newfilter.maskBits ^ 0x2 // xor with puffle collision category 4294967295 4294967293
         newfilter.maskBits = intMask >>> 0 // convert back to unsigned int
@@ -123,7 +123,7 @@ export default class MouseJointListener {
         // b2Body_Disable(this.body)
         // b2Body_SetType(this.body, b2BodyType.b2_staticBody)
         b2Shape_SetFilter(this.shape, newfilter)
-        
+
         // restore ball and object posititon
         b2Body_SetTransform(this.body, new b2Vec2(pos.x,pos.y), this.storedBodyCoords.q)
         // b2Body_SetTransform(puffle, new b2Vec2(ball_pos.x, ball_pos.y))
@@ -131,7 +131,7 @@ export default class MouseJointListener {
 
 
 
-        
+
         // var bodyCenter = new b2Vec2(Math.abs(Main.instance.mouseX / Simulation.WORLD_RATIO - this.__targetFixture.GetBody().GetWorldCenter().x),Math.abs(Main.instance.mouseY / Simulation.WORLD_RATIO - this.__targetFixture.GetBody().GetWorldCenter().y));
         // bodyCenter.x /= (b2Shape_GetAABB(this.shape).GetExtents().x + this.__targetFixture.GetAABB().GetExtents().y) / 2;
         // bodyCenter.y /= (this.__targetFixture.GetAABB().GetExtents().x + this.__targetFixture.GetAABB().GetExtents().y) / 2;
@@ -155,7 +155,7 @@ export default class MouseJointListener {
     }
 
 	// Write your code here.
- 
+
 	// private function createMouseJointListener(param1:MouseEvent) : void
     //   {
     //      var _loc2_:b2FilterData = null;
