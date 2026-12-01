@@ -29,18 +29,18 @@ export default class Ramp extends Phaser.GameObjects.Image {
 		this.scaleX = 1.0749031453417137;
 		this.scaleY = 1.0433343833098792;
 
-		// body
-		const body = b2CreateBody(this.scene.worldId, { 
+		// physicsBody
+		const physicsBody = b2CreateBody(this.scene.worldId, { 
 			...b2DefaultBodyDef(), 
 			type: b2BodyType.b2_dynamicBody, 
 			position: pxmVec2(this.x, -this.y)
 		});
 
-		// add body to this
-		AddSpriteToWorld(this.scene.worldId, this, { bodyId: body });
+		// add physicsBody to this
+		AddSpriteToWorld(this.scene.worldId, this, { bodyId: physicsBody });
 
 		// shape
-		const shape = b2CreatePolygonShape(body, { 
+		const shape = b2CreatePolygonShape(physicsBody, { 
 			...b2DefaultShapeDef(), 
 			customColor: 5811817, 
 			filter: { 
@@ -54,18 +54,18 @@ export default class Ramp extends Phaser.GameObjects.Image {
 		new MouseJointListener(this);
 
 		this.shape = shape;
-		this.body = body;
+		this.physicsBody = physicsBody;
 
 		/* START-USER-CTR-CODE */
 		this.scene.events.once("scene-awake", this.createJoint, this);
-		
+
 		/* END-USER-CTR-CODE */
 	}
 
 	/** @type {b2ShapeId} */
 	shape;
 	/** @type {b2BodyId} */
-	body;
+	physicsBody;
 	/** @type {Phaser.GameObjects.GameObject} */
 	jointBody;
 	/** @type {Phaser.GameObjects.GameObject} */
@@ -78,7 +78,7 @@ export default class Ramp extends Phaser.GameObjects.Image {
 	createJoint() {
 		/* START-USER-CTR-CODE */
 		const jointDef = b2DefaultRevoluteJointDef();
-		jointDef.bodyIdA = this.body;
+		jointDef.bodyIdA = this.physicsBody;
 		jointDef.bodyIdB = this.jointBody;
 		jointDef.localAnchorA = { x: .95, y: 0 };
 		jointDef.localAnchorB = { x: 0, y: 0 };
@@ -90,6 +90,7 @@ export default class Ramp extends Phaser.GameObjects.Image {
 		// jointDef.enableSpring = true
 		const jointId = b2CreateRevoluteJoint(this.scene.worldId, jointDef)
 		this.jointId = jointId
+
 
 		/* END-USER-CTR-CODE */
 	}

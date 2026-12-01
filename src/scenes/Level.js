@@ -21,6 +21,7 @@ import { b2DefaultShapeDef } from "../box2d/PhaserBox2D.js";
 import { b2Circle } from "../box2d/PhaserBox2D.js";
 import { pxm } from "../box2d/PhaserBox2D.js";
 import { b2Vec2 } from "../box2d/PhaserBox2D.js";
+import Restart from "./Restart.js";
 import { WorldStep } from "../box2d/PhaserBox2D.js";
 import { UpdateWorldSprites } from "../box2d/PhaserBox2D.js";
 import { b2WorldId } from "../box2d/PhaserBox2D.js";
@@ -198,19 +199,23 @@ export default class Level extends Phaser.Scene {
 		joint.visible = false;
 		joint.isFilled = true;
 
-		// body
-		const body = b2CreateBody(this.worldId, { 
+		// jointBody
+		const jointBody = b2CreateBody(this.worldId, { 
 			...b2DefaultBodyDef(), 
 			position: pxmVec2(632, -809)
 		});
 
-		// add body to joint
-		AddSpriteToWorld(this.worldId, joint, { bodyId: body });
+		// add jointBody to joint
+		AddSpriteToWorld(this.worldId, joint, { bodyId: jointBody });
 
 		// shape
-		const shape = b2CreateCircleShape(body, { 
+		const shape = b2CreateCircleShape(jointBody, { 
 			...b2DefaultShapeDef()
 		}, new b2Circle(new b2Vec2(pxm(0), pxm(0)), pxm(4)));
+
+		// restart
+		const restart = new Restart(this, 1408, 64);
+		this.add.existing(restart);
 
 		// ground_3 (prefab fields)
 		ground_3.material = "wall";
@@ -219,7 +224,7 @@ export default class Level extends Phaser.Scene {
 		ground_4.material = "wall";
 
 		// ramp (prefab fields)
-		ramp.jointBody = body;
+		ramp.jointBody = jointBody;
 
 		// puffle (prefab fields)
 		puffle.scale = 0.8;
@@ -227,7 +232,7 @@ export default class Level extends Phaser.Scene {
 		this.ramp = ramp;
 		this.puffle = puffle;
 		this.shape = shape;
-		this.body = body;
+		this.jointBody = jointBody;
 
 		this.events.emit("scene-awake");
 	}
@@ -245,7 +250,7 @@ export default class Level extends Phaser.Scene {
 	/** @type {b2ShapeId} */
 	shape;
 	/** @type {b2BodyId} */
-	body;
+	jointBody;
 	/** @type {b2WorldId} */
 	worldId;
 

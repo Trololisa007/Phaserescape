@@ -32,7 +32,7 @@
                 {
                     "type": "b2Body",
                     "id": "729e9f40-7c89-4309-bc2b-4fe33e50e307",
-                    "label": "body",
+                    "label": "physicsBody",
                     "scope": "CLASS",
                     "_type": 2,
                     "list": [

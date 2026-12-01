@@ -50,28 +50,28 @@ export default class MouseJointListener {
         this.gameObject.on('pointerdown', pointer => {
             mouseJoint = CreateMouseJoint({ worldId: this.gameObject.scene.worldId,
                 bodyIdA: this.mouseBody.bodyId,
-                bodyIdB: this.gameObject.body,
+                bodyIdB: this.gameObject.physicsBody,
                 collideConnected: false,
                 maxForce: 10300,
                 hertz: 100,
                 dampingRatio: 0.9,
                 target: pxmVec2(pointer.worldX, -pointer.worldY)
             });
-
+            this.gameObject.setAlpha(0.5)
             console.log('created', mouseJoint.jointId);
         })
-
+        
         this.gameObject.scene.input.on('pointermove', pointer => {
-
+            
             if (mouseJoint && b2Joint_IsValid(mouseJoint.jointId))
-            {
-                const xf = b2Body_GetTransform(this.mouseBody.bodyId);
-
-                //  Optional, but a much better 'feel'
-                b2Body_SetTransform(this.mouseBody.bodyId, pxmVec2(pointer.worldX, -pointer.worldY), xf.q);
-
-                b2MouseJoint_SetTarget(mouseJoint.jointId, pxmVec2(pointer.worldX, -pointer.worldY));
-
+                {
+                    const xf = b2Body_GetTransform(this.mouseBody.bodyId);
+                    
+                    //  Optional, but a much better 'feel'
+                    b2Body_SetTransform(this.mouseBody.bodyId, pxmVec2(pointer.worldX, -pointer.worldY), xf.q);
+                    
+                    b2MouseJoint_SetTarget(mouseJoint.jointId, pxmVec2(pointer.worldX, -pointer.worldY));
+                    
                 // var bodyCenterDiff = new b2Vec2(Math.abs(Main.instance.mouseX / Simulation.WORLD_RATIO - this.__targetFixture.GetBody().GetWorldCenter().x),Math.abs(Main.instance.mouseY / Simulation.WORLD_RATIO - this.__targetFixture.GetBody().GetWorldCenter().y));
                 // bodyCenterDiff.x /= (b2Shape_GetAABB(this.shape).GetExtents().x + this.__targetFixture.GetAABB().GetExtents().y) / 2;
                 // bodyCenterDiff.y /= (this.__targetFixture.GetAABB().GetExtents().x + this.__targetFixture.GetAABB().GetExtents().y) / 2;
@@ -81,15 +81,16 @@ export default class MouseJointListener {
             }
 
         });
-
+        
         this.gameObject.scene.input.on('pointerup', pointer => {
-
+            
             if (mouseJoint)
             {
                 b2DestroyJoint(mouseJoint.jointId);
                 b2Body_SetTransform(this.mouseBody.bodyId, new b2Vec2(0,0), new b2Rot(0,0))
                 mouseJoint = null;
                 console.log('destroyed');
+                this.gameObject.setAlpha(1)
             }
 
         });

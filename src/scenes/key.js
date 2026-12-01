@@ -25,17 +25,17 @@ export default class key extends Phaser.GameObjects.Sprite {
 
 		this.play({"key":"key","frameRate":90});
 
-		// body
-		const body = b2CreateBody(this.scene.worldId, { 
+		// physicsBody
+		const physicsBody = b2CreateBody(this.scene.worldId, { 
 			...b2DefaultBodyDef(), 
 			position: pxmVec2(this.x, -this.y)
 		});
 
-		// add body to this
-		AddSpriteToWorld(this.scene.worldId, this, { bodyId: body });
+		// add physicsBody to this
+		AddSpriteToWorld(this.scene.worldId, this, { bodyId: physicsBody });
 
 		// shape
-		const shape = b2CreatePolygonShape(body, { 
+		const shape = b2CreatePolygonShape(physicsBody, { 
 			...b2DefaultShapeDef(), 
 			isSensor: true, 
 			filter: { 

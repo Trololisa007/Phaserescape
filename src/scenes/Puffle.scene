@@ -30,7 +30,7 @@
                 {
                     "type": "b2Body",
                     "id": "3b1ec2cf-9e93-492a-b421-c58f13a6a7eb",
-                    "label": "body",
+                    "label": "physicsBody",
                     "scope": "CLASS",
                     "_type": 2,
                     "sleepThreshold": -1,

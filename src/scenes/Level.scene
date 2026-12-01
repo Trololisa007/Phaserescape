@@ -370,7 +370,7 @@
             ],
             "label": "ramp",
             "scope": "CLASS",
-            "jointBody": "body",
+            "jointBody": "jointBody",
             "x": 561,
             "y": 808
         },
@@ -485,7 +485,7 @@
                 {
                     "type": "b2Body",
                     "id": "90a85e19-e9a5-46ff-98a2-5bab99e5cc05",
-                    "label": "body",
+                    "label": "jointBody",
                     "scope": "CLASS",
                     "positionX": 632,
                     "positionY": -809,
@@ -500,6 +500,17 @@
                     ]
                 }
             ]
+        },
+        {
+            "prefabId": "13a378d6-19a7-44c8-be56-7c799bd721df",
+            "id": "33a02487-e483-4684-a3e4-0ec38e0b88ba",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "restart",
+            "x": 1408,
+            "y": 64
         }
     ],
     "plainObjects": [],

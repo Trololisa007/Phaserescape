@@ -42,11 +42,11 @@ export default class Ground extends Phaser.GameObjects.Rectangle {
 		const worldId = this.scene.worldId
 		const scale = GetWorldScale()
 
-		var body = b2DefaultBodyDef()
-		body.rotation = new b2Rot(Math.cos(-this.rotation), Math.sin(-this.rotation))
+		var physicsBody = b2DefaultBodyDef()
+		physicsBody.rotation = new b2Rot(Math.cos(-this.rotation), Math.sin(-this.rotation))
 		const pos = new pxmVec2(this.x, -this.y)
 		const size = new b2Vec2(this.width/scale/2, this.height/scale/2)
-		var poly = CreateBoxPolygon({ worldId, type: STATIC, bodyDef: body, position: pos, size: size, friction: this.materialMap[this.material], restitution: this.restitutionMap[this.material]});
+		var poly = CreateBoxPolygon({ worldId, type: STATIC, bodyDef: physicsBody, position: pos, size: size, friction: this.materialMap[this.material], restitution: this.restitutionMap[this.material]});
 		b2Shape_SetFilter(poly.bodyId, {categoryBits: 1, maskBits: 6, groupIndex: 0})
 		this.setAlpha(0)
 

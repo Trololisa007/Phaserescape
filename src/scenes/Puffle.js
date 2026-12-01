@@ -38,8 +38,8 @@ export default class Puffle extends Phaser.GameObjects.Image {
 
 		this.setInteractive(new Phaser.Geom.Circle(64.5, 65, 64.5), Phaser.Geom.Circle.Contains);
 
-		// body
-		const body = b2CreateBody(this.scene.worldId, { 
+		// physicsBody
+		const physicsBody = b2CreateBody(this.scene.worldId, { 
 			...b2DefaultBodyDef(), 
 			type: b2BodyType.b2_dynamicBody, 
 			position: pxmVec2(this.x, -this.y), 
@@ -47,11 +47,11 @@ export default class Puffle extends Phaser.GameObjects.Image {
 			isAwake: true
 		});
 
-		// add body to this
-		AddSpriteToWorld(this.scene.worldId, this, { bodyId: body });
+		// add physicsBody to this
+		AddSpriteToWorld(this.scene.worldId, this, { bodyId: physicsBody });
 
 		// shape
-		const shape = b2CreateCircleShape(body, { 
+		const shape = b2CreateCircleShape(physicsBody, { 
 			...b2DefaultShapeDef(), 
 			friction: 1.5, 
 			restitution: 0.2, 
@@ -67,11 +67,11 @@ export default class Puffle extends Phaser.GameObjects.Image {
 		new MouseJointListener(this);
 
 		this.shape = shape;
-		this.body = body;
+		this.physicsBody = physicsBody;
 
 		/* START-USER-CTR-CODE */
-		this.radius = b2Shape_GetCircle(body).radius
-		this.density = b2Shape_GetDensity(body)
+		this.radius = b2Shape_GetCircle(physicsBody).radius
+		this.density = b2Shape_GetDensity(physicsBody)
 		this.cursors = this.scene.input.keyboard.createCursorKeys()
 		this.keyD = this.scene.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.D);
 		this.keyA = this.scene.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.A);
@@ -93,7 +93,7 @@ export default class Puffle extends Phaser.GameObjects.Image {
 	/** @type {b2ShapeId} */
 	shape;
 	/** @type {b2BodyId} */
-	body;
+	physicsBody;
 	/** @type {number} */
 	scale = 0.8;
 
@@ -102,16 +102,16 @@ export default class Puffle extends Phaser.GameObjects.Image {
 	updateScale(scale = this.scale) {
 		this.SCALE = scale
 		const circle = new b2Circle(new b2Vec2(0,0), this.radius*this.SCALE)
-		b2Shape_SetCircle(this.body, circle)
+		b2Shape_SetCircle(this.physicsBody, circle)
 		this.setScale(this.SCALE, this.SCALE)
-		b2Shape_SetDensity(this.body, this.density * (this.SCALE**2))
-		b2Body_ApplyMassFromShapes(this.body)
+		b2Shape_SetDensity(this.physicsBody, this.density * (this.SCALE**2))
+		b2Body_ApplyMassFromShapes(this.physicsBody)
 
 	}
 
 	update() {
 		// console.log(time)
-		if (!this.body) {
+		if (!this.physicsBody) {
 			return
 		}
 		var vel = NaN;
@@ -124,11 +124,11 @@ export default class Puffle extends Phaser.GameObjects.Image {
 		var rightDown = this.cursors.right.isDown || this.keyD.isDown;
 		var keyDown = leftDown || rightDown;
 		if(keyDown){
-			// console.log("right: %s, left: %s", rightDown, leftDown, time, b2Body_GetMass(this.body))
+			// console.log("right: %s, left: %s", rightDown, leftDown, time, b2Body_GetMass(this.physicsBody))
 
 		}
 
-		const bodyId = this.body;
+		const bodyId = this.physicsBody;
 		if(keyDown)
 		{
 			this.isActivelyRolling = true;
@@ -142,13 +142,13 @@ export default class Puffle extends Phaser.GameObjects.Image {
 			{
 			b2Body_ApplyTorque(bodyId,this.TORQUE_PER_UPDATE);
 			// this.puffleColors.scaleX = 1;
-			// this.body.scaleX = 1;
+			// this.physicsBody.scaleX = 1;
 			}
 			if(rightDown && b2Body_GetAngularVelocity(bodyId) > -this.MAX_ANGULAR_VELOCITY)
 			{
 			b2Body_ApplyTorque(bodyId,-this.TORQUE_PER_UPDATE);
 			// this.puffleColors.scaleX = -1;
-			// this.body.scaleX = -1;
+			// this.physicsBody.scaleX = -1;
 			}
 			// this.puffleColors.rotation = this.__body.GetAngularVelocity() * 2 + this.__puffleRotationOffset;
 		}

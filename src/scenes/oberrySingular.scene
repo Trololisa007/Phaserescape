@@ -29,7 +29,7 @@
                 {
                     "type": "b2Body",
                     "id": "00bb1714-044b-4918-af6b-7335a9dc8815",
-                    "label": "body",
+                    "label": "physicsBody",
                     "list": [
                         {
                             "type": "b2BoxShape",

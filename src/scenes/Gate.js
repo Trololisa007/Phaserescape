@@ -26,17 +26,17 @@ export default class Gate extends Phaser.GameObjects.Sprite {
 		this.scaleX = 0.9088408228352384;
 		this.scaleY = 0.9088408228352384;
 
-		// body
-		const body = b2CreateBody(this.scene.worldId, { 
+		// physicsBody
+		const physicsBody = b2CreateBody(this.scene.worldId, { 
 			...b2DefaultBodyDef(), 
 			position: pxmVec2(this.x, -this.y)
 		});
 
-		// add body to this
-		AddSpriteToWorld(this.scene.worldId, this, { bodyId: body });
+		// add physicsBody to this
+		AddSpriteToWorld(this.scene.worldId, this, { bodyId: physicsBody });
 
 		// shape
-		const shape = b2CreatePolygonShape(body, { 
+		const shape = b2CreatePolygonShape(physicsBody, { 
 			...b2DefaultShapeDef(), 
 			customColor: 15728640, 
 			filter: { 
@@ -46,7 +46,7 @@ export default class Gate extends Phaser.GameObjects.Sprite {
 			}
 		}, b2MakeBox(pxm(8.71), pxm(129.9642376654391)));
 
-		this.body = body;
+		this.physicsBody = physicsBody;
 
 		/* START-USER-CTR-CODE */
 		this.scene.events.on("open-door",this.openDoor,this)
@@ -54,14 +54,14 @@ export default class Gate extends Phaser.GameObjects.Sprite {
 	}
 
 	/** @type {b2BodyId} */
-	body;
+	physicsBody;
 
 	/* START-USER-CODE */
 
 	openDoor() {
 		this.play({"key":"gate","frameRate":90,"repeat":0})
 		// set collision mask to 4
-		b2Shape_SetFilter(this.body, {maskBits: 4})
+		b2Shape_SetFilter(this.physicsBody, {maskBits: 4})
 
 		// play bling above all foreground sprites
 		const bling = this.scene.add.sprite(this.x, this.y)
