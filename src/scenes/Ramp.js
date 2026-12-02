@@ -80,7 +80,7 @@ export default class Ramp extends Phaser.GameObjects.Image {
 		const jointDef = b2DefaultRevoluteJointDef();
 		jointDef.bodyIdA = this.physicsBody;
 		jointDef.bodyIdB = this.jointBody;
-		jointDef.localAnchorA = { x: .95, y: 0 };
+		jointDef.localAnchorA = { x: 1, y: 0 };
 		jointDef.localAnchorB = { x: 0, y: 0 };
 		// jointDef.collideConnected = false;
 		jointDef.maxMotorTorque = 2000

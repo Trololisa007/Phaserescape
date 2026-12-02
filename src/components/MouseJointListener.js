@@ -30,9 +30,15 @@ export default class MouseJointListener {
 		gameObject["__MouseJointListener"] = this;
 
 		/* START-USER-CTR-CODE */
-		this.gameObject.scene.events.once("scene-awake", this.createListeners, this);
-		const mouseBody = CreateCircle({ worldId: this.gameObject.scene.worldId, type: STATIC, radius: 0.3});
+		const mouseBody = CreateCircle({ worldId: this.gameObject.scene.worldId, type: STATIC, radius: 0.3, filter: {maskBits: 0, categoryBits: 0}});
+        if (mouseBody.shapeId) {
+            const filter = b2Shape_GetFilter(mouseBody.shapeId);
+            filter.categoryBits = 0;
+            filter.maskBits = 0;
+            b2Shape_SetFilter(mouseBody.shapeId, filter);
+        }
         this.mouseBody = mouseBody
+		this.gameObject.scene.events.once("scene-awake", this.createListeners, this);
 		/* END-USER-CTR-CODE */
 	}
 
@@ -48,6 +54,14 @@ export default class MouseJointListener {
         let mouseJoint = null;
 
         this.gameObject.on('pointerdown', pointer => {
+            
+            let pBodyId = this.gameObject.physicsBody
+            let pShapeId = this.gameObject.shape
+            let storedFilterData = b2Shape_GetFilter(pShapeId)
+            let intMask = storedFilterData.maskBits ^ 0x2 // xor with puffle collision category 4294967295 4294967293
+            storedFilterData.maskBits = intMask >>> 0 // convert back to unsigned int
+            b2Shape_SetFilter(pShapeId, storedFilterData)
+            
             mouseJoint = CreateMouseJoint({ worldId: this.gameObject.scene.worldId,
                 bodyIdA: this.mouseBody.bodyId,
                 bodyIdB: this.gameObject.physicsBody,
@@ -59,6 +73,7 @@ export default class MouseJointListener {
             });
             this.gameObject.setAlpha(0.5)
             console.log('created', mouseJoint.jointId);
+            
         })
 
         this.gameObject.scene.input.on('pointermove', pointer => {
@@ -86,6 +101,13 @@ export default class MouseJointListener {
 
             if (mouseJoint)
             {
+                let pBodyId = this.gameObject.physicsBody
+                let pShapeId = this.gameObject.shape
+                let storedFilterData = b2Shape_GetFilter(pShapeId)
+                let intMask = storedFilterData.maskBits ^ 0x2 // xor with puffle collision category 4294967295 4294967293
+                storedFilterData.maskBits = intMask >>> 0 // convert back to unsigned int
+                b2Shape_SetFilter(pShapeId, storedFilterData)
+
                 b2DestroyJoint(mouseJoint.jointId);
                 b2Body_SetTransform(this.mouseBody.bodyId, new b2Vec2(0,0), new b2Rot(0,0))
                 mouseJoint = null;

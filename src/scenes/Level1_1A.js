@@ -6,6 +6,7 @@
 import { CreateWorld } from "../box2d/PhaserBox2D.js";
 import { SetWorldScale } from "../box2d/PhaserBox2D.js";
 import { b2DefaultWorldDef } from "../box2d/PhaserBox2D.js";
+import { PhaserDebugDraw } from "../box2d/PhaserDebugDraw.js";
 import Ground from "./Ground.js";
 import Ramp from "./Ramp.js";
 import Gate from "./Gate.js";
@@ -25,6 +26,7 @@ import Restart from "./Restart.js";
 import Exit from "./Exit.js";
 import { WorldStep } from "../box2d/PhaserBox2D.js";
 import { UpdateWorldSprites } from "../box2d/PhaserBox2D.js";
+import { b2World_Draw } from "../box2d/PhaserBox2D.js";
 import { b2WorldId } from "../box2d/PhaserBox2D.js";
 /* START-USER-IMPORTS */
 /* END-USER-IMPORTS */
@@ -44,6 +46,8 @@ export default class Level1_1A extends Phaser.Scene {
 		this.jointBody;
 		/** @type {b2WorldId} */
 		this.worldId;
+		/** @type {Phaser.GameObjects.Graphics} */
+		this.debugGraphics;
 
 
 		/* START-USER-CTR-CODE */
@@ -232,6 +236,10 @@ export default class Level1_1A extends Phaser.Scene {
 		const exit = new Exit(this, 1469, 43);
 		this.add.existing(exit);
 
+		// Box2D debug graphics
+		this.debugGraphics = this.add.graphics();
+		this.debugDraw = new PhaserDebugDraw(this.debugGraphics, this.game.scale.width, this.game.scale.height, 65);
+
 		// ground_3 (prefab fields)
 		ground_3.material = "wall";
 
@@ -252,15 +260,25 @@ export default class Level1_1A extends Phaser.Scene {
 		this.events.emit("scene-awake");
 	}
 
-	update(time, delta) {
+	updateWord(time, delta) {
 
 		WorldStep({ worldId: this.worldId, deltaTime: delta });
 		UpdateWorldSprites(this.worldId);
+		this.debugGraphics.clear();
+		b2World_Draw(this.worldId, this.debugDraw);
 	}
 
 
 	/* START-USER-CODE */
+	update(time, delta) {
 
+		WorldStep({ worldId: this.worldId, deltaTime: delta, subStepCount: 10 });
+		UpdateWorldSprites(this.worldId);
+		if (this.debugDraw) {
+			this.debugGraphics.clear();
+			b2World_Draw(this.worldId, this.debugDraw);
+		}
+	}
 	// Write your code here
 
 	create() {

@@ -166,21 +166,21 @@ export default class Level1_5A extends Phaser.Scene {
 		layer_1.add(ground_16);
 
 		// ground_17
-		const ground_17 = new Ground(this, 526, 453, 63, 29);
+		const ground_17 = new Ground(this, 526, 450, 63, 29);
 		ground_17.scaleX = 1;
 		ground_17.scaleY = 1;
 		ground_17.angle = 43;
 		layer_1.add(ground_17);
 
 		// ground_18
-		const ground_18 = new Ground(this, 449, 424, 123, 33);
+		const ground_18 = new Ground(this, 449, 421, 123, 33);
 		ground_18.scaleX = 1;
 		ground_18.scaleY = 1;
 		ground_18.angle = 10;
 		layer_1.add(ground_18);
 
 		// ground_19
-		const ground_19 = new Ground(this, 274, 448, 255, 33);
+		const ground_19 = new Ground(this, 274, 445, 255, 33);
 		ground_19.scaleX = 1;
 		ground_19.scaleY = 1;
 		ground_19.angle = -16;
@@ -365,7 +365,7 @@ export default class Level1_5A extends Phaser.Scene {
 		this.events.emit("scene-awake");
 	}
 
-	update(time, delta) {
+	updateWord(time, delta) {
 
 		WorldStep({ worldId: this.worldId, deltaTime: delta });
 		UpdateWorldSprites(this.worldId);
@@ -375,6 +375,15 @@ export default class Level1_5A extends Phaser.Scene {
 
 
 	/* START-USER-CODE */
+	update(time, delta) {
+
+		WorldStep({ worldId: this.worldId, deltaTime: delta, subStepCount: 10 });
+		UpdateWorldSprites(this.worldId);
+		if (this.debugDraw) {
+			this.debugGraphics.clear();
+			b2World_Draw(this.worldId, this.debugDraw);
+		}
+	}
 
 	// Write your code here
 

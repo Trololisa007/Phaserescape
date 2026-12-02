@@ -14,6 +14,8 @@
         "borderWidth": 1520,
         "borderHeight": 960,
         "box2dGenerateWorldCode": true,
+        "box2dSceneGenerateDebugCode": true,
+        "box2dSceneGenerateUpdateCode": false,
         "box2dWorld_scale": 65,
         "box2dWorld_contactHertz": 60,
         "box2dWorld_contactDampingRatio": 0,
