@@ -23,6 +23,10 @@ export default class Gate extends Phaser.GameObjects.Sprite {
 	constructor(scene, x, y, texture, frame, xargs) {
 		super(scene, x ?? 0, y ?? 0, texture || "gate", frame ?? "Symbol 340001.png");
 
+		/** @type {b2BodyId} */
+		this.physicsBody;
+
+
 		this.scaleX = 0.9088408228352384;
 		this.scaleY = 0.9088408228352384;
 
@@ -49,17 +53,17 @@ export default class Gate extends Phaser.GameObjects.Sprite {
 		this.physicsBody = physicsBody;
 
 		/* START-USER-CTR-CODE */
-		
+		this.scene.events.once("scene-awake", () => {
+			this.scene.events.on("open-door",this.openDoor,this)
+		})
+		this.once(Phaser.Scenes.Events.DESTROY, () => { 
+			this.scene.events.off("open-door",this.openDoor,this)
+		})
 		/* END-USER-CTR-CODE */
 	}
-
-	/** @type {b2BodyId} */
-	physicsBody;
-
+	
+	
 	/* START-USER-CODE */
-	start() {
-		this.scene.events.on("open-door",this.openDoor,this)
-	}
 
 	openDoor() {
 		this.play({"key":"gate","frameRate":90,"repeat":0})

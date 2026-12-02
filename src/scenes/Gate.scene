@@ -2,6 +2,7 @@
     "id": "f61250a5-1e61-4661-839a-aecf5d5bb516",
     "sceneType": "PREFAB",
     "settings": {
+        "javaScriptInitFieldsInConstructor": true,
         "exportClass": true,
         "autoImport": true,
         "importFileExtension": true,

@@ -26,14 +26,24 @@ import { WorldStep } from "../box2d/PhaserBox2D.js";
 import { UpdateWorldSprites } from "../box2d/PhaserBox2D.js";
 import { b2WorldId } from "../box2d/PhaserBox2D.js";
 /* START-USER-IMPORTS */
-// import { b2DefaultWorldDef } from "../box2d/PhaserBox2D.js";
-import { GetWorldScale } from "../box2d/PhaserBox2D.js";
 /* END-USER-IMPORTS */
 
-export default class Level extends Phaser.Scene {
+export default class Level1_1A extends Phaser.Scene {
 
 	constructor() {
-		super("Level");
+		super("Level1_1A");
+
+		/** @type {Ramp} */
+		this.ramp;
+		/** @type {Puffle} */
+		this.puffle;
+		/** @type {b2ShapeId} */
+		this.shape;
+		/** @type {b2BodyId} */
+		this.jointBody;
+		/** @type {b2WorldId} */
+		this.worldId;
+
 
 		/* START-USER-CTR-CODE */
 		// Write your code here.
@@ -243,28 +253,14 @@ export default class Level extends Phaser.Scene {
 		UpdateWorldSprites(this.worldId);
 	}
 
-	/** @type {Ramp} */
-	ramp;
-	/** @type {Puffle} */
-	puffle;
-	/** @type {b2ShapeId} */
-	shape;
-	/** @type {b2BodyId} */
-	jointBody;
-	/** @type {b2WorldId} */
-	worldId;
 
 	/* START-USER-CODE */
 
-	// Write more your code here
+	// Write your code here
 
 	create() {
 
-		// this.world = CreateWorld({ worldDef: b2DefaultWorldDef() });
-		// this.worldId = this.world.worldId;
 		this.editorCreate();
-		this.WORLDSCALE = GetWorldScale()
-
 	}
 
 	/* END-USER-CODE */

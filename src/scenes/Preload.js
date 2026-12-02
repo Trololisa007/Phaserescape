@@ -4,12 +4,20 @@
 /* START OF COMPILED CODE */
 
 /* START-USER-IMPORTS */
+import LevelSelect from "./LevelSelect.js";
+// import Level1_1A from "./Level1_1A.js";
+
+
 /* END-USER-IMPORTS */
 
 export default class Preload extends Phaser.Scene {
 
 	constructor() {
 		super("Preload");
+
+		/** @type {Phaser.GameObjects.Rectangle} */
+		this.progressBar;
+
 
 		/* START-USER-CTR-CODE */
 		// Write your code here.
@@ -52,15 +60,15 @@ export default class Preload extends Phaser.Scene {
 		this.events.emit("scene-awake");
 	}
 
-	/** @type {Phaser.GameObjects.Rectangle} */
-	progressBar;
 
 	/* START-USER-CODE */
 
 	// Write your code here
 
 	preload() {
-
+		this.scene.add("LevelSelect", LevelSelect);
+		// this.scene.add("Level1_1A", Level1_1A);
+		//ADD SCENE HERE
 		this.editorCreate();
 
 		this.editorPreload();
@@ -75,7 +83,7 @@ export default class Preload extends Phaser.Scene {
 
 	create() {
 
-		this.scene.start("Level");
+		this.scene.start("LevelSelect");
 	}
 
 	/* END-USER-CODE */

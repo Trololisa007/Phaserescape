@@ -1,4 +1,3 @@
-import Level from "./scenes/Level.js";
 import Preload from "./scenes/Preload.js";
 
 window.addEventListener('load', function () {
@@ -20,7 +19,6 @@ window.addEventListener('load', function () {
 	// Phaser.Core.Config.apply({target: 14, limit: 14})
 
 	game.scene.add("Preload", Preload);
-	game.scene.add("Level", Level);
 	game.scene.add("Boot", Boot, true);
 });
 
