@@ -37,6 +37,7 @@ export default class key extends Phaser.GameObjects.Sprite {
 		// shape
 		const shape = b2CreatePolygonShape(physicsBody, { 
 			...b2DefaultShapeDef(), 
+			customColor: 15531027, 
 			isSensor: true, 
 			filter: { 
 				categoryBits: 8, 

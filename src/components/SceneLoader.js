@@ -42,8 +42,8 @@ export default class SceneLoader extends UserComponent {
 	async lazyLoad(sceneKey) {
 		// start scene if already loaded. if not, load and then start.
 		if (!this.gameObject.scene.scene.get(sceneKey)) {
-			const module = await import(`../../src/scenes/${this.sceneKey}.js`);
-			const SceneClass = module.default;
+			var module = await import(`../../src/scenes/${this.sceneKey}.js`);
+			var SceneClass = module.default;
 			this.gameObject.scene.scene.add(sceneKey, SceneClass, true);
 		} else {
 			this.gameObject.scene.scene.start(sceneKey);

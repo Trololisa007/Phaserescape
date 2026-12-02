@@ -1,0 +1,44 @@
+
+// You can write more code here
+
+/* START OF COMPILED CODE */
+
+import ButtonAnimator from "../components/ButtonAnimator.js";
+/* START-USER-IMPORTS */
+/* END-USER-IMPORTS */
+
+export default class Exit extends Phaser.GameObjects.Container {
+
+	constructor(scene, x, y) {
+		super(scene, x ?? 0, y ?? 0);
+
+		// restart
+		const restart = scene.add.image(0, 0, "buttons", "close1.png");
+		this.add(restart);
+
+		// restart (components)
+		const restartButtonAnimator = new ButtonAnimator(restart);
+		restartButtonAnimator.texOver = "close2.png";
+		restartButtonAnimator.texOut = "close1.png";
+		restartButtonAnimator.texOn = "close3.png";
+
+		this.restart = restart;
+
+		/* START-USER-CTR-CODE */
+		this.restart.on("pointerup", () => {this.scene.scene.start("LevelSelect")})
+		/* END-USER-CTR-CODE */
+	}
+
+	/** @type {Phaser.GameObjects.Image} */
+	restart;
+
+	/* START-USER-CODE */
+
+	// Write your code here.
+
+	/* END-USER-CODE */
+}
+
+/* END OF COMPILED CODE */
+
+// You can write more code here

@@ -96,13 +96,6 @@
                 "key": "foreground2"
             },
             {
-                "url": [
-                    "assets/audio/gameplayLoop.mp3"
-                ],
-                "type": "audio",
-                "key": "gameplayLoop"
-            },
-            {
                 "type": "multiatlas",
                 "url": "assets/atlas/gate.json",
                 "path": "assets/atlas",
@@ -119,13 +112,6 @@
                 "url": "assets/images/hintMask.png",
                 "type": "image",
                 "key": "hintMask"
-            },
-            {
-                "url": [
-                    "assets/audio/intro.mp3"
-                ],
-                "type": "audio",
-                "key": "intro"
             },
             {
                 "url": [

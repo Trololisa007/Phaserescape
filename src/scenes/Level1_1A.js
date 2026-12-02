@@ -22,6 +22,7 @@ import { b2Circle } from "../box2d/PhaserBox2D.js";
 import { pxm } from "../box2d/PhaserBox2D.js";
 import { b2Vec2 } from "../box2d/PhaserBox2D.js";
 import Restart from "./Restart.js";
+import Exit from "./Exit.js";
 import { WorldStep } from "../box2d/PhaserBox2D.js";
 import { UpdateWorldSprites } from "../box2d/PhaserBox2D.js";
 import { b2WorldId } from "../box2d/PhaserBox2D.js";
@@ -224,8 +225,12 @@ export default class Level1_1A extends Phaser.Scene {
 		}, new b2Circle(new b2Vec2(pxm(0), pxm(0)), pxm(4)));
 
 		// restart
-		const restart = new Restart(this, 1408, 64);
+		const restart = new Restart(this, 81, 52);
 		this.add.existing(restart);
+
+		// exit
+		const exit = new Exit(this, 1469, 43);
+		this.add.existing(exit);
 
 		// ground_3 (prefab fields)
 		ground_3.material = "wall";

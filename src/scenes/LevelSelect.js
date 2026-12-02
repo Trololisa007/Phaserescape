@@ -46,9 +46,6 @@ export default class LevelSelect extends Phaser.Scene {
 		// buttonLock1_png_2
 		this.add.image(1220.5, 546, "buttons", "buttonLock1.png");
 
-		// buttonLock1_png_3
-		this.add.image(311.5, 737, "buttons", "buttonLock1.png");
-
 		// buttonLock1_png_4
 		this.add.image(614.5, 737, "buttons", "buttonLock1.png");
 
@@ -90,6 +87,20 @@ export default class LevelSelect extends Phaser.Scene {
 		text_3.text = "emotional support dino";
 		text_3.setStyle({ "fontSize": "30px" });
 
+		// Level1-1A_1
+		const level1_1A_1 = this.add.image(311.10824000676246, 695.4783690717665, "buttons", "buttonW1Top1.png");
+
+		// buttonW1Bottom4_png_2
+		this.add.image(310.60824000676246, 775.4783690717665, "buttons", "buttonW1Bottom4.png");
+
+		// text_1
+		const text_1 = this.add.text(200.60824000676246, 664.4783690717665, "", {});
+		text_1.text = "Level 5";
+		text_1.setStyle({ "color": "#0c57a9ff", "fontSize": "36px", "stroke": "#0c57a9ff", "strokeThickness": 4 });
+
+		// buttonLock1_png
+		this.add.image(615, 545, "buttons", "buttonLock1.png");
+
 		// level1_1A (components)
 		const level1_1AButtonAnimator = new ButtonAnimator(level1_1A);
 		level1_1AButtonAnimator.texOver = "buttonW1Top2.png";
@@ -103,6 +114,14 @@ export default class LevelSelect extends Phaser.Scene {
 		buttonW1Top1_png_2ButtonAnimator.texOver = "buttonW1Top2.png";
 		buttonW1Top1_png_2ButtonAnimator.texOut = "buttonW1Top1.png";
 		buttonW1Top1_png_2ButtonAnimator.texOn = "buttonW1Top3.png";
+
+		// level1_1A_1 (components)
+		const level1_1A_1ButtonAnimator = new ButtonAnimator(level1_1A_1);
+		level1_1A_1ButtonAnimator.texOver = "buttonW1Top2.png";
+		level1_1A_1ButtonAnimator.texOut = "buttonW1Top1.png";
+		level1_1A_1ButtonAnimator.texOn = "buttonW1Top3.png";
+		const level1_1A_1SceneLoader = new SceneLoader(level1_1A_1);
+		level1_1A_1SceneLoader.sceneKey = "Level1_5A";
 
 		this.events.emit("scene-awake");
 	}

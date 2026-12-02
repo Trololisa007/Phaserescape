@@ -82,7 +82,10 @@ export default class Preload extends Phaser.Scene {
 	}
 
 	create() {
-
+		const intro = this.sound.add('intro');
+		const gameplayLoop = this.sound.add('gameplayLoop', {loop: true});
+		intro.on('complete', () => { gameplayLoop.play() });
+		intro.play();
 		this.scene.start("LevelSelect");
 	}
 

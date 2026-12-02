@@ -2,7 +2,6 @@
     "id": "f314f09b-b435-4a42-a3a1-1bc204246003",
     "sceneType": "SCENE",
     "settings": {
-        "snapEnabled": true,
         "snapWidth": 176,
         "snapHeight": 64,
         "javaScriptInitFieldsInConstructor": true,
@@ -510,8 +509,19 @@
                 "y"
             ],
             "label": "restart",
-            "x": 1408,
-            "y": 64
+            "x": 81,
+            "y": 52
+        },
+        {
+            "prefabId": "4019326a-8a4d-4724-8c86-e8f80e48fd92",
+            "id": "6ab7abda-01d4-4d37-937c-fc9a41751ee8",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "exit",
+            "x": 1469,
+            "y": 43
         }
     ],
     "plainObjects": [],

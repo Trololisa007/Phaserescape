@@ -2,9 +2,23 @@
     "section1": {
         "files": [
             {
+                "url": [
+                    "assets/audio/gameplayLoop.mp3"
+                ],
+                "type": "audio",
+                "key": "gameplayLoop"
+            },
+            {
                 "url": "assets/guapen.png",
                 "type": "image",
                 "key": "guapen"
+            },
+            {
+                "url": [
+                    "assets/audio/intro.mp3"
+                ],
+                "type": "audio",
+                "key": "intro"
             }
         ]
     },

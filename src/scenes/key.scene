@@ -36,6 +36,7 @@
                             "label": "shape",
                             "filterCategoryBits": 8,
                             "filterMaskBits": 2,
+                            "customColor": "#ecfc13",
                             "isSensor": true,
                             "halfWidth": 73,
                             "halfHeight": 39
