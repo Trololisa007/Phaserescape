@@ -4,7 +4,7 @@
 /* START OF COMPILED CODE */
 
 /* START-USER-IMPORTS */
-import { b2Body_Disable, b2Body_Enable, b2Body_GetPosition, b2Body_GetShapeCount, b2Body_GetShapes, b2Body_GetTransform, b2Body_SetAwake, b2Body_SetTransform, b2BodyId, b2MakeBox, b2Shape_GetFilter, b2Shape_SetFilter, b2ShapeId, b2World_SetCustomFilterCallback, WorldStep, b2Vec2, b2Body_SetAngularVelocity, b2Body_GetAngularVelocity, b2Body_SetFixedRotation, b2Body_SetLinearDamping, b2Body_SetAngularDamping, b2Shape_GetAABB, b2DestroyBody, b2Rot } from "../box2d/PhaserBox2D.js";
+import { b2Body_Disable, b2Body_Enable, b2Body_GetPosition, b2Body_GetShapeCount, b2Body_GetShapes, b2Body_GetTransform, b2Body_SetAwake, b2Body_SetTransform, b2BodyId, b2MakeBox, b2Shape_GetFilter, b2Shape_SetFilter, b2ShapeId, b2World_SetCustomFilterCallback, WorldStep, b2Vec2, b2Body_SetAngularVelocity, b2Body_GetAngularVelocity, b2Body_SetFixedRotation, b2Body_SetLinearDamping, b2Body_SetAngularDamping, b2Shape_GetAABB, b2DestroyBody, b2Rot, b2GetShape } from "../box2d/PhaserBox2D.js";
 import { b2CreatePolygonShape } from "../box2d/PhaserBox2D.js";
 // import { b2MakeBox } from "../box2d/PhaserBox2D.js";
 import { b2DefaultShapeDef } from "../box2d/PhaserBox2D.js";
@@ -18,7 +18,8 @@ import { pxmVec2 } from "../box2d/PhaserBox2D.js";
 import { CreateCircle } from "../box2d/PhaserBox2D.js";
 import { STATIC } from "../box2d/PhaserBox2D.js";
 import { b2DestroyJoint } from "../box2d/PhaserBox2D.js";
-// import { b2Rot } from "../box2d/PhaserBox2D.js";
+import { b2ResetProxy } from "../box2d/PhaserBox2D.js";
+import { b2GetWorldLocked } from "../box2d/PhaserBox2D.js";
 
 
 /* END-USER-IMPORTS */
@@ -57,10 +58,19 @@ export default class MouseJointListener {
             
             let pBodyId = this.gameObject.physicsBody
             let pShapeId = this.gameObject.shape
-            let storedFilterData = b2Shape_GetFilter(pShapeId)
-            let intMask = storedFilterData.maskBits ^ 0x2 // xor with puffle collision category 4294967295 4294967293
-            storedFilterData.maskBits = intMask >>> 0 // convert back to unsigned int
-            b2Shape_SetFilter(pShapeId, storedFilterData)
+            
+            // b2Body_Disable(pBodyId)
+            this.storedFilterData = b2Shape_GetFilter(pShapeId)
+            let newfilter = {
+                categoryBits: this.storedFilterData.categoryBits,
+                maskBits: this.storedFilterData.maskBits,
+                groupIndex: this.storedFilterData.groupIndex
+            }
+            let intMask = newfilter.maskBits ^ 0x2 // xor with puffle collision category 4294967295 4294967293
+            newfilter.maskBits = intMask >>> 0 // convert back to unsigned int
+            b2Shape_SetFilter(pShapeId, newfilter)
+            const worldId = this.gameObject.scene.worldId
+            // b2Body_Enable(pBodyId)
             
             mouseJoint = CreateMouseJoint({ worldId: this.gameObject.scene.worldId,
                 bodyIdA: this.mouseBody.bodyId,
@@ -103,10 +113,17 @@ export default class MouseJointListener {
             {
                 let pBodyId = this.gameObject.physicsBody
                 let pShapeId = this.gameObject.shape
-                let storedFilterData = b2Shape_GetFilter(pShapeId)
-                let intMask = storedFilterData.maskBits ^ 0x2 // xor with puffle collision category 4294967295 4294967293
-                storedFilterData.maskBits = intMask >>> 0 // convert back to unsigned int
-                b2Shape_SetFilter(pShapeId, storedFilterData)
+                this.storedFilterData = b2Shape_GetFilter(pShapeId)
+
+                // YOU MUST create completely new filter - filter is not updated if you mutate the original filter.
+                let newfilter = {
+                    categoryBits: this.storedFilterData.categoryBits,
+                    maskBits: this.storedFilterData.maskBits,
+                    groupIndex: this.storedFilterData.groupIndex
+                }
+                let intMask = newfilter.maskBits ^ 0x2 // xor with puffle collision category 4294967295 4294967293
+                newfilter.maskBits = intMask >>> 0 // convert back to unsigned int
+                b2Shape_SetFilter(pShapeId, newfilter)
 
                 b2DestroyJoint(mouseJoint.jointId);
                 b2Body_SetTransform(this.mouseBody.bodyId, new b2Vec2(0,0), new b2Rot(0,0))
@@ -130,7 +147,11 @@ export default class MouseJointListener {
         // const ballW = b2Body_GetAngularVelocity(puffle)
 
 
-        var newfilter = this.storedFilterData
+        var newfilter = {
+            categoryBits: this.storedFilterData.categoryBits,
+            maskBits: this.storedFilterData.maskBits,
+            groupIndex: this.storedFilterData.groupIndex
+        }
         const intMask = newfilter.maskBits ^ 0x2 // xor with puffle collision category 4294967295 4294967293
         newfilter.maskBits = intMask >>> 0 // convert back to unsigned int
         b2Shape_SetFilter(this.shape, newfilter)

@@ -16,7 +16,10 @@ export default class SceneLoader extends UserComponent {
 		gameObject["__SceneLoader"] = this;
 
 		/* START-USER-CTR-CODE */
-		// Write your code here.
+		this.gameObject.on("pointerup", this.lazyLoad, this);
+		this.gameObject.scene.events.once(Phaser.Scenes.Events.REMOVED_FROM_SCENE, () => { 
+			this.gameObject.off("pointerup", this.lazyLoad, this)
+		})
 		/* END-USER-CTR-CODE */
 	}
 
@@ -31,23 +34,19 @@ export default class SceneLoader extends UserComponent {
 	/* START-USER-CODE */
 
 	start() {		
-
-		this.gameObject.on("pointerup", () => {
-			this.lazyLoad(this.sceneKey)
-			// this.scene.scene.start(this.sceneKey);
-		});
+		
 	}
 	/* END-USER-CODE */
 
-	async lazyLoad(sceneKey) {
+	async lazyLoad() {
+		let sceneKey = this.sceneKey
 		// start scene if already loaded. if not, load and then start.
 		if (!this.gameObject.scene.scene.get(sceneKey)) {
 			var module = await import(`../../src/scenes/${this.sceneKey}.js`);
 			var SceneClass = module.default;
-			this.gameObject.scene.scene.add(sceneKey, SceneClass, true);
-		} else {
-			this.gameObject.scene.scene.start(sceneKey);
+			this.gameObject.scene.scene.add(sceneKey, SceneClass, false);
 		}
+		this.gameObject.scene.scene.start(sceneKey);
 	}
 }
 

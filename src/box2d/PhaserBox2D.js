@@ -16689,5 +16689,8 @@ export {
   b2Yield,
   mpx,
   pxm,
-  pxmVec2
+  pxmVec2,
+  b2ResetProxy,
+  b2GetShape,
+  b2GetWorldLocked
 };
