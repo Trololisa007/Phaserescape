@@ -1118,7 +1118,7 @@
                     "keyframe": false
                 }
             ],
-            "frameRate": 24,
+            "frameRate": 45,
             "skipMissedFrames": true,
             "repeat": -1,
             "randomFrame": false
@@ -2157,6 +2157,2167 @@
             "frameRate": 45,
             "skipMissedFrames": true,
             "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "interactiveinteractive",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "interactive",
+                    "frame": "interactive0001.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0002.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0003.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0004.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0005.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0006.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0007.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0008.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0009.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0010.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0011.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0012.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0013.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0014.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0015.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0016.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0017.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0018.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0019.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0020.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0021.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0022.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0023.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0024.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0025.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0026.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0027.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0028.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0029.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0030.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0031.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0032.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0033.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0034.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0035.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0036.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0037.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0038.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0039.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0040.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0041.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0042.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0043.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0044.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0045.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0046.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0047.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0048.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0049.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0050.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0051.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0052.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0053.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0054.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0055.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0056.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0057.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0058.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0059.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0060.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0061.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0062.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0063.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0064.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0065.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0066.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0067.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0068.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0069.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0070.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0071.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0072.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0073.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0074.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0075.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0076.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0077.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0078.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0079.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0080.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0081.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0082.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0083.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0084.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0085.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0086.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0087.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0088.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0089.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0090.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0091.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0092.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0093.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0094.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0095.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0096.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0097.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0098.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0099.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0100.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0101.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0102.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0103.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0104.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0105.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0106.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0107.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0108.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0109.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0110.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0111.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0112.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0113.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0114.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0115.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0116.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0117.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0118.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0119.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0120.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0121.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0122.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0123.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0124.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0125.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0126.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0127.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0128.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0129.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0130.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0131.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0132.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0133.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0134.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0135.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0136.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0137.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0138.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0139.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0140.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0141.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0142.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0143.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0144.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0145.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0146.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0147.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0148.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0149.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0150.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0151.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0152.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0153.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0154.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0155.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0156.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0157.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0158.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0159.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0160.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0161.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0162.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0163.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0164.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0165.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0166.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0167.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0168.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0169.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0170.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0171.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0172.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0173.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0174.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0175.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0176.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0177.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0178.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0179.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0180.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0181.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0182.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0183.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0184.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0185.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0186.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0187.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0188.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0189.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0190.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0191.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0192.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0193.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0194.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0195.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0196.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0197.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0198.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0199.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0200.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0201.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0202.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0203.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0204.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0205.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0206.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0207.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0208.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0209.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0210.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0211.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0212.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0213.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0214.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0215.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0216.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0217.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0218.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0219.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0220.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0221.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0222.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0223.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0224.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0225.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0226.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0227.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0228.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0229.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0230.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0231.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0232.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0233.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0234.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0235.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0236.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0237.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0238.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0239.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0240.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0241.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0242.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0243.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0244.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0245.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0246.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0247.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0248.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0249.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0250.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0251.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0252.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0253.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0254.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0255.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0256.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0257.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0258.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0259.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0260.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0261.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0262.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0263.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0264.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0265.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0266.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0267.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0268.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0269.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0270.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0271.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0272.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0273.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0274.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0275.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0276.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0277.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0278.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0279.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0280.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0281.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0282.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0283.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0284.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0285.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0286.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0287.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0288.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0289.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0290.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0291.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0292.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0293.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0294.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0295.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0296.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0297.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0298.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0299.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0300.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0301.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0302.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0303.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0304.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0305.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0306.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0307.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0308.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0309.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0310.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0311.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0312.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0313.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0314.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0315.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0316.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0317.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0318.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0319.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0320.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0321.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0322.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0323.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0324.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0325.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0326.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0327.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0328.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0329.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0330.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0331.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0332.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0333.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0334.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0335.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0336.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0337.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0338.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0339.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0340.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0341.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0342.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0343.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0344.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0345.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0346.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0347.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0348.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0349.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0350.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0351.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0352.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0353.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0354.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0355.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0356.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0357.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "interactive",
+                    "frame": "interactive0358.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 45,
+            "skipMissedFrames": true,
+            "delay": 2000,
+            "repeat": -1,
+            "repeatDelay": 2000,
+            "showOnStart": true,
             "randomFrame": false
         }
     ],

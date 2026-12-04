@@ -2,7 +2,6 @@
     "id": "b2d14e34-53d7-489a-a19f-974bc492a120",
     "sceneType": "SCENE",
     "settings": {
-        "snapEnabled": true,
         "javaScriptInitFieldsInConstructor": true,
         "exportClass": true,
         "autoImport": true,
@@ -145,17 +144,6 @@
             },
             "x": 1220.5,
             "y": 737
-        },
-        {
-            "type": "Image",
-            "id": "ef02902b-414f-408d-83f9-bec5970ba07b",
-            "label": "buttonW1Bottom4_png",
-            "texture": {
-                "key": "buttons",
-                "frame": "buttonW1Bottom4.png"
-            },
-            "x": 311,
-            "y": 586
         },
         {
             "type": "Text",
@@ -303,6 +291,25 @@
             },
             "x": 615,
             "y": 545
+        },
+        {
+            "type": "Image",
+            "id": "68a63d64-4bb9-4d72-930e-c416e62574e3",
+            "label": "lvl1Challenge",
+            "components": [
+                "ButtonAnimator",
+                "SceneLoader"
+            ],
+            "ButtonAnimator.texOver": "buttonW1Bottom2.png",
+            "ButtonAnimator.texOut": "buttonW1Bottom1.png",
+            "ButtonAnimator.texOn": "buttonW1Bottom3.png",
+            "SceneLoader.sceneKey": "Level1_1B",
+            "texture": {
+                "key": "buttons",
+                "frame": "buttonW1Bottom1.png"
+            },
+            "x": 311,
+            "y": 586
         }
     ],
     "plainObjects": [],

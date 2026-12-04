@@ -24,6 +24,7 @@ export default class Ground extends Phaser.GameObjects.Rectangle {
 		this.fillColor = 16479348;
 		this.isStroked = true;
 		this.strokeColor = 15794176;
+		this.strokeAlpha = 0.5;
 		this.lineWidth = 5;
 
 		/* START-USER-CTR-CODE */

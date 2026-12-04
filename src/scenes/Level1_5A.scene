@@ -14,24 +14,24 @@
         "borderWidth": 1520,
         "borderHeight": 960,
         "box2dGenerateWorldCode": true,
-        "box2dSceneGenerateDebugCode": true,
         "box2dSceneGenerateUpdateCode": false,
-        "box2dWorld_scale": 65,
+        "box2dWorld_scale": 60,
+        "box2dWorld_hitEventThreshold": 0,
         "box2dWorld_contactHertz": 60,
         "box2dWorld_contactDampingRatio": 0,
+        "box2dWorld_maximumLinearVelocity": 4000,
         "box2dWorld_enableSleep": false
     },
     "displayList": [
         {
-            "type": "Rectangle",
-            "id": "aee4116f-c725-4424-b906-edc10320515c",
-            "label": "rectangle_1",
-            "x": 865,
-            "y": 446,
-            "isFilled": true,
-            "fillColor": "#1e1e1e",
-            "width": 2269,
-            "height": 1236
+            "type": "Image",
+            "id": "b1e50960-ef26-4fe5-af13-b9e0dae16881",
+            "label": "level5BG",
+            "texture": {
+                "key": "Level5BG"
+            },
+            "x": 760,
+            "y": 480
         },
         {
             "type": "Image",
@@ -40,8 +40,9 @@
             "texture": {
                 "key": "Level5Ground"
             },
-            "x": 704,
-            "y": 448
+            "x": 705,
+            "y": 422,
+            "visible": false
         },
         {
             "type": "Layer",
@@ -59,8 +60,8 @@
                         "angle"
                     ],
                     "label": "ground",
-                    "x": 637,
-                    "y": 660,
+                    "x": 638,
+                    "y": 635,
                     "angle": -6,
                     "width": 108,
                     "height": 55
@@ -76,10 +77,10 @@
                         "angle"
                     ],
                     "label": "ground_1",
-                    "x": 571,
-                    "y": 698,
-                    "angle": -55.00000000000006,
-                    "width": 108,
+                    "x": 549,
+                    "y": 702,
+                    "angle": -54,
+                    "width": 180,
                     "height": 55
                 },
                 {
@@ -93,10 +94,10 @@
                         "angle"
                     ],
                     "label": "ground_2",
-                    "x": 493,
-                    "y": 785,
-                    "angle": -47,
-                    "width": 211,
+                    "x": 485,
+                    "y": 767,
+                    "angle": -44,
+                    "width": 243,
                     "height": 55
                 },
                 {
@@ -110,8 +111,8 @@
                         "angle"
                     ],
                     "label": "ground_3",
-                    "x": 402,
-                    "y": 859,
+                    "x": 422,
+                    "y": 819,
                     "angle": -36,
                     "width": 211,
                     "height": 55
@@ -127,8 +128,8 @@
                         "angle"
                     ],
                     "label": "ground_4",
-                    "x": 334,
-                    "y": 901,
+                    "x": 347,
+                    "y": 872,
                     "angle": -21,
                     "width": 211,
                     "height": 55
@@ -144,8 +145,8 @@
                         "angle"
                     ],
                     "label": "ground_5",
-                    "x": 249,
-                    "y": 925,
+                    "x": 241,
+                    "y": 900,
                     "angle": -12,
                     "width": 211,
                     "height": 55
@@ -161,8 +162,8 @@
                         "angle"
                     ],
                     "label": "ground_6",
-                    "x": 154,
-                    "y": 939,
+                    "x": 174,
+                    "y": 915,
                     "angle": 0,
                     "width": 440,
                     "height": 55
@@ -178,8 +179,8 @@
                         "angle"
                     ],
                     "label": "ground_7",
-                    "x": 37,
-                    "y": 930,
+                    "x": 57,
+                    "y": 912,
                     "angle": 13,
                     "width": 213,
                     "height": 55
@@ -197,8 +198,8 @@
                         "scaleY"
                     ],
                     "label": "ground_8",
-                    "x": 746,
-                    "y": 667,
+                    "x": 748,
+                    "y": 645,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": 13,
@@ -218,8 +219,8 @@
                         "scaleY"
                     ],
                     "label": "ground_9",
-                    "x": 950,
-                    "y": 790,
+                    "x": 952,
+                    "y": 768,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": 37,
@@ -239,8 +240,8 @@
                         "scaleY"
                     ],
                     "label": "ground_10",
-                    "x": 1064,
-                    "y": 872,
+                    "x": 1056,
+                    "y": 841,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": 33,
@@ -260,8 +261,8 @@
                         "scaleY"
                     ],
                     "label": "ground_11",
-                    "x": 1172,
-                    "y": 904,
+                    "x": 1182,
+                    "y": 876,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": -16,
@@ -281,8 +282,8 @@
                         "scaleY"
                     ],
                     "label": "ground_12",
-                    "x": 1359,
-                    "y": 886,
+                    "x": 1369,
+                    "y": 861,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": 3,
@@ -302,8 +303,8 @@
                         "scaleY"
                     ],
                     "label": "ground_13",
-                    "x": 60,
-                    "y": 666,
+                    "x": 66,
+                    "y": 646,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": -45.00000000000006,
@@ -323,8 +324,8 @@
                         "scaleY"
                     ],
                     "label": "ground_14",
-                    "x": 231,
-                    "y": 580,
+                    "x": 237,
+                    "y": 560,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": -10,
@@ -344,8 +345,8 @@
                         "scaleY"
                     ],
                     "label": "ground_15",
-                    "x": 321,
-                    "y": 566,
+                    "x": 327,
+                    "y": 546,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": -4,
@@ -365,8 +366,8 @@
                         "scaleY"
                     ],
                     "label": "ground_16",
-                    "x": 476,
-                    "y": 516,
+                    "x": 482,
+                    "y": 496,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": -39,
@@ -386,8 +387,8 @@
                         "scaleY"
                     ],
                     "label": "ground_17",
-                    "x": 526,
-                    "y": 450,
+                    "x": 530,
+                    "y": 424,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": 43,
@@ -407,12 +408,12 @@
                         "scaleY"
                     ],
                     "label": "ground_18",
-                    "x": 449,
-                    "y": 421,
+                    "x": 458,
+                    "y": 398,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": 10,
-                    "width": 123,
+                    "width": 110,
                     "height": 33
                 },
                 {
@@ -428,11 +429,11 @@
                         "scaleY"
                     ],
                     "label": "ground_19",
-                    "x": 274,
-                    "y": 445,
+                    "x": 289,
+                    "y": 420,
                     "scaleX": 1,
                     "scaleY": 1,
-                    "angle": -16,
+                    "angle": -15,
                     "width": 255,
                     "height": 33
                 },
@@ -449,8 +450,8 @@
                         "scaleY"
                     ],
                     "label": "ground_20",
-                    "x": 86,
-                    "y": 473,
+                    "x": 92,
+                    "y": 448,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": 0,
@@ -470,12 +471,12 @@
                         "scaleY"
                     ],
                     "label": "ground_21",
-                    "x": 882,
-                    "y": 380,
+                    "x": 880,
+                    "y": 354,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": -42,
-                    "width": 206,
+                    "width": 215,
                     "height": 33
                 },
                 {
@@ -491,12 +492,12 @@
                         "scaleY"
                     ],
                     "label": "ground_22",
-                    "x": 1096,
-                    "y": 316,
+                    "x": 1102,
+                    "y": 289,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": 0,
-                    "width": 297,
+                    "width": 305,
                     "height": 33
                 },
                 {
@@ -512,8 +513,8 @@
                         "scaleY"
                     ],
                     "label": "ground_23",
-                    "x": 967,
-                    "y": 444,
+                    "x": 966,
+                    "y": 419,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": 0,
@@ -533,8 +534,8 @@
                         "scaleY"
                     ],
                     "label": "ground_24",
-                    "x": 1031,
-                    "y": 454,
+                    "x": 1037,
+                    "y": 426,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": 9,
@@ -554,8 +555,8 @@
                         "scaleY"
                     ],
                     "label": "ground_25",
-                    "x": 1254,
-                    "y": 457,
+                    "x": 1260,
+                    "y": 429,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": -14,
@@ -575,8 +576,8 @@
                         "scaleY"
                     ],
                     "label": "ground_26",
-                    "x": 1328,
-                    "y": 413,
+                    "x": 1334,
+                    "y": 385,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": 92,
@@ -596,8 +597,8 @@
                         "scaleY"
                     ],
                     "label": "ground_27",
-                    "x": 1320,
-                    "y": 357,
+                    "x": 1326,
+                    "y": 329,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": 68,
@@ -617,8 +618,8 @@
                         "scaleY"
                     ],
                     "label": "ground_28",
-                    "x": 1280,
-                    "y": 328,
+                    "x": 1286,
+                    "y": 300,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": 17,
@@ -641,58 +642,12 @@
                     "label": "ground_29",
                     "material": "wall",
                     "x": -45,
-                    "y": 475,
+                    "y": 465,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": 90,
                     "width": 1090,
                     "height": 89
-                },
-                {
-                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
-                    "id": "3b663c75-f777-4d64-8afd-c8ac53187082",
-                    "unlock": [
-                        "x",
-                        "y",
-                        "width",
-                        "height",
-                        "angle",
-                        "scaleX",
-                        "scaleY",
-                        "material"
-                    ],
-                    "label": "ground_30",
-                    "material": "wall",
-                    "x": 1494,
-                    "y": 427,
-                    "scaleX": 1,
-                    "scaleY": 1,
-                    "angle": -90,
-                    "width": 502,
-                    "height": -54
-                },
-                {
-                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
-                    "id": "aa6ac7f5-5637-4e59-8e9c-cc0bb3899fc0",
-                    "unlock": [
-                        "x",
-                        "y",
-                        "width",
-                        "height",
-                        "angle",
-                        "scaleX",
-                        "scaleY",
-                        "material"
-                    ],
-                    "label": "ground_31",
-                    "material": "wall",
-                    "x": 1451,
-                    "y": 136,
-                    "scaleX": 1,
-                    "scaleY": 1,
-                    "angle": -101,
-                    "width": 502,
-                    "height": -54
                 },
                 {
                     "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
@@ -709,8 +664,8 @@
                     ],
                     "label": "ground_32",
                     "material": "iceSlick",
-                    "x": 1443,
-                    "y": 638,
+                    "x": 1442,
+                    "y": 612,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": -1,
@@ -732,8 +687,8 @@
                     ],
                     "label": "ground_33",
                     "material": "iceSlick",
-                    "x": 1469,
-                    "y": 604,
+                    "x": 1461,
+                    "y": 594,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": -33,
@@ -756,7 +711,7 @@
                     "label": "ground_34",
                     "material": "wall",
                     "x": 1515,
-                    "y": 387,
+                    "y": 360,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": -90,
@@ -779,7 +734,7 @@
                     "label": "ground_35",
                     "material": "wall",
                     "x": 1488,
-                    "y": 221,
+                    "y": 194,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": -102,
@@ -796,8 +751,8 @@
                 "y"
             ],
             "label": "gate",
-            "x": 1344,
-            "y": 773
+            "x": 1355,
+            "y": 759
         },
         {
             "prefabId": "a754b751-3f77-44f9-baed-04affac7b68a",
@@ -809,9 +764,9 @@
             ],
             "label": "puffle",
             "scope": "CLASS",
-            "scale": 0.8,
-            "x": 107,
-            "y": 825
+            "scale": 0.6,
+            "x": 93,
+            "y": 822
         },
         {
             "prefabId": "2e3ea0ce-1547-4eba-aa80-9e8d29867ef6",
@@ -823,7 +778,7 @@
             "label": "oberry1",
             "displayName": "oberry1",
             "x": 1162,
-            "y": 245
+            "y": 223
         },
         {
             "type": "Image",
@@ -833,7 +788,7 @@
                 "key": "exitOver"
             },
             "x": 1396,
-            "y": 706,
+            "y": 684,
             "scaleX": 0.9548678780088681,
             "scaleY": 0.9548678780088681,
             "visible": false
@@ -846,8 +801,8 @@
                 "y"
             ],
             "label": "sprite_2",
-            "x": 118,
-            "y": 407
+            "x": 87,
+            "y": 388
         },
         {
             "prefabId": "2e3ea0ce-1547-4eba-aa80-9e8d29867ef6",
@@ -858,8 +813,39 @@
             ],
             "label": "oberry2",
             "displayName": "oberry2",
-            "x": 621,
-            "y": 65
+            "x": 568,
+            "y": 93
+        },
+        {
+            "prefabId": "4b2e6061-6a39-48e2-8c88-6c8ecb50cbee",
+            "id": "26643165-4128-413e-a088-46d37042c1fc",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "ice",
+            "x": 328,
+            "y": 109
+        },
+        {
+            "type": "Image",
+            "id": "fc3dcde7-0855-4c6f-9253-5c3a3f675d8f",
+            "label": "exitOver_1",
+            "texture": {
+                "key": "exitOver"
+            },
+            "x": 1405,
+            "y": 689
+        },
+        {
+            "type": "Image",
+            "id": "edd3fbf9-4509-4f2d-85bf-ce69c3489a4f",
+            "label": "level5FG",
+            "texture": {
+                "key": "Level5FG"
+            },
+            "originX": 0,
+            "originY": 0
         },
         {
             "prefabId": "13a378d6-19a7-44c8-be56-7c799bd721df",
@@ -882,6 +868,19 @@
             "label": "exit",
             "x": 1476,
             "y": 45
+        },
+        {
+            "type": "Sprite",
+            "id": "05434fcb-db6a-4bb0-8337-d395b57df1af",
+            "label": "sprite_1",
+            "texture": {
+                "key": "interactive",
+                "frame": "interactive0001.png"
+            },
+            "x": 481,
+            "y": 256,
+            "animationPlayMethod": 1,
+            "animationKey": "interactiveinteractive"
         }
     ],
     "plainObjects": [],

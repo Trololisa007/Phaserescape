@@ -83,7 +83,7 @@ export default class Ramp extends Phaser.GameObjects.Image {
 		jointDef.localAnchorA = { x: 1, y: 0 };
 		jointDef.localAnchorB = { x: 0, y: 0 };
 		// jointDef.collideConnected = false;
-		jointDef.maxMotorTorque = 2000
+		jointDef.maxMotorTorque = 1000
 		jointDef.enableMotor = true
 		jointDef.hertz = 60
 		jointDef.dampingRatio=1

@@ -6,7 +6,6 @@
 import { CreateWorld } from "../box2d/PhaserBox2D.js";
 import { SetWorldScale } from "../box2d/PhaserBox2D.js";
 import { b2DefaultWorldDef } from "../box2d/PhaserBox2D.js";
-import { PhaserDebugDraw } from "../box2d/PhaserDebugDraw.js";
 import Ground from "./Ground.js";
 import Ramp from "./Ramp.js";
 import Gate from "./Gate.js";
@@ -26,7 +25,6 @@ import Restart from "./Restart.js";
 import Exit from "./Exit.js";
 import { WorldStep } from "../box2d/PhaserBox2D.js";
 import { UpdateWorldSprites } from "../box2d/PhaserBox2D.js";
-import { b2World_Draw } from "../box2d/PhaserBox2D.js";
 import { b2WorldId } from "../box2d/PhaserBox2D.js";
 /* START-USER-IMPORTS */
 /* END-USER-IMPORTS */
@@ -46,8 +44,6 @@ export default class Level1_1A extends Phaser.Scene {
 		this.jointBody;
 		/** @type {b2WorldId} */
 		this.worldId;
-		/** @type {Phaser.GameObjects.Graphics} */
-		this.debugGraphics;
 
 
 		/* START-USER-CTR-CODE */
@@ -58,7 +54,7 @@ export default class Level1_1A extends Phaser.Scene {
 	/** @returns {void} */
 	editorCreate() {
 		// Box2D world creation
-		SetWorldScale(65);
+		SetWorldScale(60);
 		const world = CreateWorld({ worldDef: { 
 			...b2DefaultWorldDef(), 
 			contactHertz: 60, 
@@ -135,7 +131,7 @@ export default class Level1_1A extends Phaser.Scene {
 		layer_1.add(ground_13);
 
 		// ground_14
-		const ground_14 = new Ground(this, 48, 625, 176, 64);
+		const ground_14 = new Ground(this, 53, 612, 176, 40);
 		layer_1.add(ground_14);
 
 		// ground_15
@@ -170,7 +166,7 @@ export default class Level1_1A extends Phaser.Scene {
 		rampMid_1.angle = -34;
 
 		// ramp
-		const ramp = new Ramp(this, 561, 808);
+		const ramp = new Ramp(this, 557, 808);
 		this.add.existing(ramp);
 
 		// symbol_3
@@ -208,7 +204,7 @@ export default class Level1_1A extends Phaser.Scene {
 		this.add.existing(oberry2);
 
 		// joint
-		const joint = this.add.ellipse(632, 809, 128, 128);
+		const joint = this.add.ellipse(629, 809, 128, 128);
 		joint.scaleX = 0.11252039644799927;
 		joint.scaleY = 0.11252039644799927;
 		joint.visible = false;
@@ -217,7 +213,7 @@ export default class Level1_1A extends Phaser.Scene {
 		// jointBody
 		const jointBody = b2CreateBody(this.worldId, { 
 			...b2DefaultBodyDef(), 
-			position: pxmVec2(632, -809)
+			position: pxmVec2(629, -809)
 		});
 
 		// add jointBody to joint
@@ -235,10 +231,6 @@ export default class Level1_1A extends Phaser.Scene {
 		// exit
 		const exit = new Exit(this, 1469, 43);
 		this.add.existing(exit);
-
-		// Box2D debug graphics
-		this.debugGraphics = this.add.graphics();
-		this.debugDraw = new PhaserDebugDraw(this.debugGraphics, this.game.scale.width, this.game.scale.height, 65);
 
 		// ground_3 (prefab fields)
 		ground_3.material = "wall";
@@ -264,15 +256,13 @@ export default class Level1_1A extends Phaser.Scene {
 
 		WorldStep({ worldId: this.worldId, deltaTime: delta });
 		UpdateWorldSprites(this.worldId);
-		this.debugGraphics.clear();
-		b2World_Draw(this.worldId, this.debugDraw);
 	}
 
 
 	/* START-USER-CODE */
 	update(time, delta) {
 
-		WorldStep({ worldId: this.worldId, deltaTime: delta, subStepCount: 10 });
+		WorldStep({ worldId: this.worldId, deltaTime: delta, subStepCount: 6 });
 		UpdateWorldSprites(this.worldId);
 		if (this.debugDraw) {
 			this.debugGraphics.clear();

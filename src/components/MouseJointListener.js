@@ -4,7 +4,7 @@
 /* START OF COMPILED CODE */
 
 /* START-USER-IMPORTS */
-import { b2Body_Disable, b2Body_Enable, b2Body_GetPosition, b2Body_GetShapeCount, b2Body_GetShapes, b2Body_GetTransform, b2Body_SetAwake, b2Body_SetTransform, b2BodyId, b2MakeBox, b2Shape_GetFilter, b2Shape_SetFilter, b2ShapeId, b2World_SetCustomFilterCallback, WorldStep, b2Vec2, b2Body_SetAngularVelocity, b2Body_GetAngularVelocity, b2Body_SetFixedRotation, b2Body_SetLinearDamping, b2Body_SetAngularDamping, b2Shape_GetAABB, b2DestroyBody, b2Rot, b2GetShape } from "../box2d/PhaserBox2D.js";
+import { b2Body_Disable, b2Body_Enable, b2Body_GetPosition, b2Body_GetShapeCount, b2Body_GetShapes, b2Body_GetTransform, b2Body_SetAwake, b2Body_SetTransform, b2BodyId, b2MakeBox, b2Shape_GetFilter, b2Shape_SetFilter, b2ShapeId, b2World_SetCustomFilterCallback, WorldStep, b2Vec2, b2Body_SetAngularVelocity, b2Body_GetAngularVelocity, b2Body_SetFixedRotation, b2Body_SetLinearDamping, b2Body_SetAngularDamping, b2Shape_GetAABB, b2DestroyBody, b2Rot, b2GetShape, b2Body_GetWorldCenterOfMass, b2Add } from "../box2d/PhaserBox2D.js";
 import { b2CreatePolygonShape } from "../box2d/PhaserBox2D.js";
 // import { b2MakeBox } from "../box2d/PhaserBox2D.js";
 import { b2DefaultShapeDef } from "../box2d/PhaserBox2D.js";
@@ -20,6 +20,9 @@ import { STATIC } from "../box2d/PhaserBox2D.js";
 import { b2DestroyJoint } from "../box2d/PhaserBox2D.js";
 import { b2ResetProxy } from "../box2d/PhaserBox2D.js";
 import { b2GetWorldLocked } from "../box2d/PhaserBox2D.js";
+import { b2Sub } from "../box2d/PhaserBox2D.js";
+// import { b2Body_SetLinearDamping } from "../box2d/PhaserBox2D.js";
+// import { b2Body_SetAngularDamping } from "../box2d/PhaserBox2D.js";
 
 
 /* END-USER-IMPORTS */
@@ -40,6 +43,7 @@ export default class MouseJointListener {
         }
         this.mouseBody = mouseBody
 		this.gameObject.scene.events.once("scene-awake", this.createListeners, this);
+        this.mouseDownInScene = false
 		/* END-USER-CTR-CODE */
 	}
 
@@ -55,6 +59,8 @@ export default class MouseJointListener {
         let mouseJoint = null;
 
         this.gameObject.on('pointerdown', pointer => {
+            if (this.mouseDownInScene){return}
+            this.mouseDownInScene = true
             
             let pBodyId = this.gameObject.physicsBody
             let pShapeId = this.gameObject.shape
@@ -71,6 +77,10 @@ export default class MouseJointListener {
             b2Shape_SetFilter(pShapeId, newfilter)
             const worldId = this.gameObject.scene.worldId
             // b2Body_Enable(pBodyId)
+
+            const bodyCenter = b2Body_GetWorldCenterOfMass(pBodyId)
+            const ptPos = pxmVec2(pointer.worldX, -pointer.worldY)
+            const dif = b2Sub(bodyCenter, ptPos)
             
             mouseJoint = CreateMouseJoint({ worldId: this.gameObject.scene.worldId,
                 bodyIdA: this.mouseBody.bodyId,
@@ -79,10 +89,12 @@ export default class MouseJointListener {
                 maxForce: 10300,
                 hertz: 100,
                 dampingRatio: 0.9,
-                target: pxmVec2(pointer.worldX, -pointer.worldY)
+                target: b2Add(pxmVec2(pointer.worldX, -pointer.worldY),dif) 
             });
             this.gameObject.setAlpha(0.5)
             console.log('created', mouseJoint.jointId);
+            b2Body_SetAngularDamping(pBodyId, 20)
+                b2Body_SetLinearDamping(pBodyId, 20)
             
         })
 
@@ -108,9 +120,11 @@ export default class MouseJointListener {
         });
 
         this.gameObject.scene.input.on('pointerup', pointer => {
+            if (!this.mouseDownInScene){return}
 
             if (mouseJoint)
             {
+                this.mouseDownInScene=false
                 let pBodyId = this.gameObject.physicsBody
                 let pShapeId = this.gameObject.shape
                 this.storedFilterData = b2Shape_GetFilter(pShapeId)
@@ -130,6 +144,8 @@ export default class MouseJointListener {
                 mouseJoint = null;
                 console.log('destroyed');
                 this.gameObject.setAlpha(1)
+                b2Body_SetAngularDamping(pBodyId, 0)
+                b2Body_SetLinearDamping(pBodyId, 0)
             }
 
         });

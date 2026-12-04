@@ -1,0 +1,532 @@
+{
+    "id": "11f181a3-4733-47ba-bc69-566190c2a9cc",
+    "sceneType": "SCENE",
+    "settings": {
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "autoImport": true,
+        "importFileExtension": true,
+        "preloadPackFiles": [],
+        "createMethodName": "editorCreate",
+        "sceneKey": "Level1_1B",
+        "borderWidth": 1520,
+        "borderHeight": 960,
+        "box2dGenerateWorldCode": true,
+        "box2dSceneGenerateUpdateCode": false,
+        "box2dWorld_scale": 60,
+        "box2dWorld_enableSleep": false
+    },
+    "displayList": [
+        {
+            "type": "Image",
+            "id": "f4580e4b-0208-4c62-a5ca-77c0eb975f7c",
+            "label": "level1ChallengeBG",
+            "texture": {
+                "key": "Level1ChallengeBG"
+            },
+            "originX": 0,
+            "originY": 0
+        },
+        {
+            "type": "Image",
+            "id": "e3a44c0c-78b3-4219-a98d-6b1783d2a5d2",
+            "label": "level1ChallengeCollision",
+            "texture": {
+                "key": "Level1ChallengeCollision"
+            },
+            "originX": 0,
+            "originY": 0,
+            "visible": false
+        },
+        {
+            "type": "Layer",
+            "id": "b9f80f22-05a2-4104-bece-d941975a00dd",
+            "label": "layer_1",
+            "visible": false,
+            "list": [
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "5a80f872-6184-4434-8b94-415f603398f5",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height"
+                    ],
+                    "label": "ground",
+                    "x": 592,
+                    "y": 308,
+                    "width": 1232,
+                    "height": 80
+                },
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "4857b638-0257-4809-839c-67004a771051",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height",
+                        "angle"
+                    ],
+                    "label": "ground_1",
+                    "x": 818,
+                    "y": 270,
+                    "angle": -11,
+                    "width": 368,
+                    "height": 64
+                },
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "36a3a178-03b1-4839-a57e-c199e4500d05",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height",
+                        "angle"
+                    ],
+                    "label": "ground_2",
+                    "x": 1097,
+                    "y": 269,
+                    "angle": 17,
+                    "width": 240,
+                    "height": 64
+                },
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "30ea4d6c-f5c5-4848-870f-6076b371dd8f",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height",
+                        "angle",
+                        "material"
+                    ],
+                    "label": "ground_3",
+                    "material": "wall",
+                    "x": -32,
+                    "y": 388,
+                    "angle": -90,
+                    "width": 1696,
+                    "height": 64
+                },
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "94d2e9a5-20b4-4c30-8ac7-bc03a18ce04f",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height",
+                        "angle",
+                        "material"
+                    ],
+                    "label": "ground_4",
+                    "material": "snow",
+                    "x": 1552,
+                    "y": 420,
+                    "angle": -90,
+                    "width": 1696,
+                    "height": 64
+                },
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "a114b40d-5c2c-4f60-966d-794b77a3e762",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height"
+                    ],
+                    "label": "ground_5",
+                    "x": 1265,
+                    "y": 561,
+                    "width": 816,
+                    "height": 64
+                },
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "5d3c56a7-7d30-4693-bc22-217f8273e08e",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height",
+                        "angle"
+                    ],
+                    "label": "ground_6",
+                    "x": 972,
+                    "y": 530,
+                    "angle": -8,
+                    "width": 192,
+                    "height": 16
+                },
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "03607b9c-7ba2-4b9f-b68a-52c11e95adc5",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height",
+                        "angle"
+                    ],
+                    "label": "ground_7",
+                    "x": 1150,
+                    "y": 531,
+                    "angle": 9,
+                    "width": 208,
+                    "height": 16
+                },
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "e45b2d61-007a-4c91-8ec9-8aa1fd5163b5",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height"
+                    ],
+                    "label": "ground_8",
+                    "x": 624,
+                    "y": 897,
+                    "width": 1072,
+                    "height": 64
+                },
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "c1c06956-e477-49fe-bd93-45d09bfec02e",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height",
+                        "angle"
+                    ],
+                    "label": "ground_9",
+                    "x": 1168,
+                    "y": 897,
+                    "angle": -6,
+                    "width": 1072,
+                    "height": 64
+                },
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "1df110d7-ea80-4b5c-830b-ce0d0fc20efc",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height"
+                    ],
+                    "label": "ground_10",
+                    "x": 192,
+                    "y": 884,
+                    "width": 592,
+                    "height": 64
+                },
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "c5195b51-4e99-4686-9f24-c2a264053623",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height",
+                        "angle"
+                    ],
+                    "label": "ground_11",
+                    "x": 409,
+                    "y": 855,
+                    "angle": -32.00000000000006,
+                    "width": 150,
+                    "height": 16
+                },
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "95167a3b-0101-404f-b450-bb4d1d04da58",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height"
+                    ],
+                    "label": "ground_13",
+                    "x": 560,
+                    "y": 852,
+                    "width": 176,
+                    "height": 64
+                },
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "fbc2da79-7af7-41ed-a12a-114260987f2f",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height"
+                    ],
+                    "label": "ground_14",
+                    "x": 53,
+                    "y": 555,
+                    "width": 176,
+                    "height": 67
+                },
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "76730f99-7956-4330-8623-03e837fb8224",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height",
+                        "angle"
+                    ],
+                    "label": "ground_15",
+                    "x": 1246,
+                    "y": 305,
+                    "angle": 3,
+                    "width": 192,
+                    "height": 64
+                },
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "57afe1ff-4df6-46d3-9a36-a25dbc7643af",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height",
+                        "angle"
+                    ],
+                    "label": "ground_12",
+                    "x": 714,
+                    "y": 853,
+                    "angle": 30,
+                    "width": 176,
+                    "height": 14
+                }
+            ]
+        },
+        {
+            "type": "Sprite",
+            "id": "f4f2c178-ba58-4c11-96b5-b06fd747aab3",
+            "label": "RampExample",
+            "texture": {
+                "key": "RampExample",
+                "frame": "Symbol 15840001.png"
+            },
+            "x": 333,
+            "y": 679,
+            "scaleX": 0.6201078482376692,
+            "scaleY": 0.6201078482376692,
+            "angle": 8,
+            "animationPlayMethod": 1,
+            "animationKey": "Symbol",
+            "animationCustomConfig": true,
+            "animationFrameRate": 90,
+            "animationRepeatDelay": 1500
+        },
+        {
+            "type": "Sprite",
+            "id": "b9573d1a-236f-4713-86aa-344f40f0d151",
+            "label": "sprite_1",
+            "texture": {
+                "key": "2"
+            },
+            "x": 531,
+            "y": 151,
+            "scaleX": 0.45999045763456825,
+            "scaleY": 0.45999045763456825,
+            "animationPlayMethod": 1,
+            "animationKey": "inputExample",
+            "animationCustomConfig": true,
+            "animationFrameRate": 2
+        },
+        {
+            "type": "Image",
+            "id": "2f5db7b3-6eea-4a34-b876-1e1018c885e7",
+            "label": "rampMid_1",
+            "texture": {
+                "key": "rampMid"
+            },
+            "x": 443,
+            "y": 849,
+            "angle": -34,
+            "visible": false
+        },
+        {
+            "prefabId": "aa7523d6-3259-4571-a8f3-3ab56ba2972b",
+            "id": "bee7acc6-188f-4fdf-a472-ccb54912245d",
+            "unlock": [
+                "x",
+                "y",
+                "joint",
+                "jointBody"
+            ],
+            "label": "ramp",
+            "scope": "CLASS",
+            "jointBody": "jointBody",
+            "x": 557,
+            "y": 810
+        },
+        {
+            "type": "Image",
+            "id": "368f9320-e652-4f42-90b5-8dee1ad967da",
+            "label": "symbol_3",
+            "texture": {
+                "key": "Symbol 3"
+            },
+            "x": 686,
+            "y": 844,
+            "scaleX": 0.65,
+            "scaleY": 0.65,
+            "angle": 30
+        },
+        {
+            "prefabId": "f61250a5-1e61-4661-839a-aecf5d5bb516",
+            "id": "e8a8279e-cfb7-4c54-8a7d-2151b878c2c0",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "gate",
+            "x": 1346,
+            "y": 780
+        },
+        {
+            "prefabId": "a754b751-3f77-44f9-baed-04affac7b68a",
+            "id": "637dc6f6-d2b8-4371-bca1-1785ba0594f9",
+            "unlock": [
+                "x",
+                "y",
+                "scale"
+            ],
+            "label": "puffle",
+            "scope": "CLASS",
+            "scale": 0.8,
+            "x": 114,
+            "y": 181
+        },
+        {
+            "prefabId": "2e3ea0ce-1547-4eba-aa80-9e8d29867ef6",
+            "id": "b3683377-51df-4667-aadf-99e1e8a24d58",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "oberry1",
+            "displayName": "oberry1",
+            "x": 1192,
+            "y": 211
+        },
+        {
+            "type": "Image",
+            "id": "97699443-0067-4d3f-8499-0a7e97b14b98",
+            "label": "exitOver",
+            "texture": {
+                "key": "exitOver"
+            },
+            "x": 1398,
+            "y": 710,
+            "scaleX": 0.9548678780088681,
+            "scaleY": 0.9548678780088681
+        },
+        {
+            "type": "Image",
+            "id": "52080231-4e8c-4501-a566-83358c6bfa77",
+            "label": "_1foreground",
+            "texture": {
+                "key": "1foreground"
+            },
+            "x": 753,
+            "y": 500
+        },
+        {
+            "prefabId": "99b0e687-290a-4664-bcde-aa7cb78224b5",
+            "id": "65a2f2c0-1449-47a3-92f7-3653baaa3877",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "sprite_2",
+            "x": 84,
+            "y": 800
+        },
+        {
+            "prefabId": "2e3ea0ce-1547-4eba-aa80-9e8d29867ef6",
+            "id": "4f66d305-c77e-4e10-b929-bd88671aefef",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "oberry2",
+            "displayName": "oberry2",
+            "x": 66,
+            "y": 469
+        },
+        {
+            "type": "Ellipse",
+            "id": "bf8e5420-d833-4eca-b761-d06494529951",
+            "label": "joint",
+            "x": 622,
+            "y": 811,
+            "scaleX": 0.11252039644799927,
+            "scaleY": 0.11252039644799927,
+            "visible": false,
+            "isFilled": true,
+            "width": 128,
+            "height": 128,
+            "list": [
+                {
+                    "type": "b2Body",
+                    "id": "74a34703-9cf2-4a6e-8d56-1bad55873b70",
+                    "label": "jointBody",
+                    "scope": "CLASS",
+                    "positionX": 622,
+                    "positionY": -811,
+                    "list": [
+                        {
+                            "type": "b2CircleShape",
+                            "id": "bf239da4-bf57-4571-bc74-efd28ae7a2ed",
+                            "label": "shape",
+                            "scope": "CLASS",
+                            "radius": 4
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "prefabId": "13a378d6-19a7-44c8-be56-7c799bd721df",
+            "id": "914b6392-9a86-4114-84fc-03eaffa8dec5",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "restart",
+            "x": 83,
+            "y": 59
+        },
+        {
+            "prefabId": "4019326a-8a4d-4724-8c86-e8f80e48fd92",
+            "id": "129670ee-4013-48f9-b011-ee365b55e227",
+            "unlock": [
+                "x",
+                "y"
+            ],
+            "label": "exit",
+            "x": 1471,
+            "y": 50
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

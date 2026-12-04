@@ -23,7 +23,7 @@ export default class key extends Phaser.GameObjects.Sprite {
 	constructor(scene, x, y, texture, frame, xargs) {
 		super(scene, x ?? 0, y ?? 0, texture || "collectables", frame ?? "key0001.png");
 
-		this.play({"key":"key","frameRate":90});
+		this.play({"key":"key","frameRate":45});
 
 		// physicsBody
 		const physicsBody = b2CreateBody(this.scene.worldId, { 
@@ -68,7 +68,8 @@ export default class key extends Phaser.GameObjects.Sprite {
 				if (this && !this.hasTriggered) {
 					this.hasTriggered = true;
 					this.scene.events.emit("open-door")
-					this.play({"key":"bling","frameRate":90,"repeat":0,"hideOnComplete":true})
+					this.play({"key":"bling","frameRate":45,"repeat":0,"hideOnComplete":true})
+					this.scene.sound.play("key")
 				}
 			}
 		}

@@ -23,6 +23,7 @@
             "isFilled": true,
             "fillColor": "#fb7474",
             "strokeColor": "#f10000",
+            "strokeAlpha": 0.5,
             "lineWidth": 5,
             "isStroked": true,
             "width": 128,

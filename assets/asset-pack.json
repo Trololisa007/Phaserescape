@@ -114,6 +114,17 @@
                 "key": "hintMask"
             },
             {
+                "url": "assets/images/ice.png",
+                "type": "image",
+                "key": "ice"
+            },
+            {
+                "type": "multiatlas",
+                "url": "assets/atlas/interactive.json",
+                "path": "assets/atlas",
+                "key": "interactive"
+            },
+            {
                 "url": [
                     "assets/audio/key.mp3"
                 ],
@@ -131,9 +142,19 @@
                 "key": "Level1"
             },
             {
-                "url": "assets/gShapes/Level1ChallengeGround.png",
+                "url": "assets/images/Level1ChallengeBG.png",
                 "type": "image",
-                "key": "Level1ChallengeGround"
+                "key": "Level1ChallengeBG"
+            },
+            {
+                "url": "assets/gShapes/Level1ChallengeCollision.png",
+                "type": "image",
+                "key": "Level1ChallengeCollision"
+            },
+            {
+                "url": "assets/images/Level1ChallengeFG.png",
+                "type": "image",
+                "key": "Level1ChallengeFG"
             },
             {
                 "url": "assets/Level1Ground.png",
@@ -169,6 +190,16 @@
                 "url": "assets/gShapes/Level4Ground.png",
                 "type": "image",
                 "key": "Level4Ground"
+            },
+            {
+                "url": "assets/images/Level5BG.png",
+                "type": "image",
+                "key": "Level5BG"
+            },
+            {
+                "url": "assets/images/Level5FG.png",
+                "type": "image",
+                "key": "Level5FG"
             },
             {
                 "url": "assets/gShapes/Level5Ground.png",

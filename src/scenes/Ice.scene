@@ -1,0 +1,60 @@
+{
+    "id": "4b2e6061-6a39-48e2-8c88-6c8ecb50cbee",
+    "sceneType": "PREFAB",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "importFileExtension": true,
+        "preloadMethodName": "",
+        "preloadPackFiles": [],
+        "createMethodName": "",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Image",
+            "id": "77bda3fe-0552-471d-9d50-4c15014d2791",
+            "label": "ice",
+            "scope": "CLASS",
+            "components": [
+                "MouseJointListener"
+            ],
+            "hitArea.shape": "PIXEL_PERFECT",
+            "texture": {
+                "key": "ice"
+            },
+            "list": [
+                {
+                    "type": "b2Body",
+                    "id": "9ed5cd43-d1f1-4b5d-a84c-7275b3c1b0d7",
+                    "label": "physicsBody",
+                    "scope": "CLASS",
+                    "_type": 2,
+                    "isBullet": true,
+                    "list": [
+                        {
+                            "type": "b2PolygonShape",
+                            "id": "68a77f76-efb5-425d-977c-410418e9511c",
+                            "label": "shape",
+                            "scope": "CLASS",
+                            "friction": 1.5,
+                            "restitution": 0,
+                            "filterCategoryBits": 4,
+                            "filterMaskBits": 7,
+                            "density": 10,
+                            "points": "3 -83 35 82 -35 72"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

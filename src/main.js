@@ -12,7 +12,8 @@ window.addEventListener('load', function () {
 			autoCenter: Phaser.Scale.CENTER_BOTH
 		},
 		fps: {
-			min: 120
+			min: 30,
+			target: 45
 		}
 	});
 

@@ -14,9 +14,8 @@
         "borderWidth": 1520,
         "borderHeight": 960,
         "box2dGenerateWorldCode": true,
-        "box2dSceneGenerateDebugCode": true,
         "box2dSceneGenerateUpdateCode": false,
-        "box2dWorld_scale": 65,
+        "box2dWorld_scale": 60,
         "box2dWorld_contactHertz": 60,
         "box2dWorld_contactDampingRatio": 0,
         "box2dWorld_enableSleep": false
@@ -263,10 +262,10 @@
                         "height"
                     ],
                     "label": "ground_14",
-                    "x": 48,
-                    "y": 625,
+                    "x": 53,
+                    "y": 612,
                     "width": 176,
-                    "height": 64
+                    "height": 40
                 },
                 {
                     "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
@@ -373,7 +372,7 @@
             "label": "ramp",
             "scope": "CLASS",
             "jointBody": "jointBody",
-            "x": 561,
+            "x": 557,
             "y": 808
         },
         {
@@ -475,7 +474,7 @@
             "type": "Ellipse",
             "id": "501a9ea1-f2cd-407c-868e-a0d3f7b68024",
             "label": "joint",
-            "x": 632,
+            "x": 629,
             "y": 809,
             "scaleX": 0.11252039644799927,
             "scaleY": 0.11252039644799927,
@@ -489,7 +488,7 @@
                     "id": "90a85e19-e9a5-46ff-98a2-5bab99e5cc05",
                     "label": "jointBody",
                     "scope": "CLASS",
-                    "positionX": 632,
+                    "positionX": 629,
                     "positionY": -809,
                     "list": [
                         {

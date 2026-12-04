@@ -25,7 +25,7 @@
             "scaleY": 0.9088408228352384,
             "animationKey": "gate",
             "animationCustomConfig": true,
-            "animationFrameRate": 90,
+            "animationFrameRate": 45,
             "list": [
                 {
                     "type": "b2Body",

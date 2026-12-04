@@ -61,12 +61,12 @@ export default class Gate extends Phaser.GameObjects.Sprite {
 		})
 		/* END-USER-CTR-CODE */
 	}
-	
-	
+
+
 	/* START-USER-CODE */
 
 	openDoor() {
-		this.play({"key":"gate","frameRate":90,"repeat":0})
+		this.play({"key":"gate","frameRate":45,"repeat":0})
 		// set collision mask to 4
 		b2Shape_SetFilter(this.physicsBody, {maskBits: 4})
 

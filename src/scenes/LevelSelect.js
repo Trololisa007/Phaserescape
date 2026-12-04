@@ -55,9 +55,6 @@ export default class LevelSelect extends Phaser.Scene {
 		// buttonLock1_png_6
 		this.add.image(1220.5, 737, "buttons", "buttonLock1.png");
 
-		// buttonW1Bottom4_png
-		this.add.image(311, 586, "buttons", "buttonW1Bottom4.png");
-
 		// text
 		const text = this.add.text(201, 475, "", {});
 		text.text = "Level1";
@@ -101,6 +98,9 @@ export default class LevelSelect extends Phaser.Scene {
 		// buttonLock1_png
 		this.add.image(615, 545, "buttons", "buttonLock1.png");
 
+		// lvl1Challenge
+		const lvl1Challenge = this.add.image(311, 586, "buttons", "buttonW1Bottom1.png");
+
 		// level1_1A (components)
 		const level1_1AButtonAnimator = new ButtonAnimator(level1_1A);
 		level1_1AButtonAnimator.texOver = "buttonW1Top2.png";
@@ -122,6 +122,14 @@ export default class LevelSelect extends Phaser.Scene {
 		level1_1A_1ButtonAnimator.texOn = "buttonW1Top3.png";
 		const level1_1A_1SceneLoader = new SceneLoader(level1_1A_1);
 		level1_1A_1SceneLoader.sceneKey = "Level1_5A";
+
+		// lvl1Challenge (components)
+		const lvl1ChallengeButtonAnimator = new ButtonAnimator(lvl1Challenge);
+		lvl1ChallengeButtonAnimator.texOver = "buttonW1Bottom2.png";
+		lvl1ChallengeButtonAnimator.texOut = "buttonW1Bottom1.png";
+		lvl1ChallengeButtonAnimator.texOn = "buttonW1Bottom3.png";
+		const lvl1ChallengeSceneLoader = new SceneLoader(lvl1Challenge);
+		lvl1ChallengeSceneLoader.sceneKey = "Level1_1B";
 
 		this.events.emit("scene-awake");
 	}

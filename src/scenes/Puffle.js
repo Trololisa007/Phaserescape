@@ -76,7 +76,7 @@ export default class Puffle extends Phaser.GameObjects.Image {
 		this.keyD = this.scene.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.D);
 		this.keyA = this.scene.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.A);
 		this.MAX_ANGULAR_VELOCITY = 16 //* b2GetLengthUnitsPerMeter()
-		this.TORQUE_PER_UPDATE = 160  //* (b2GetLengthUnitsPerMeter() **2)
+		this.TORQUE_PER_UPDATE = 160*1.25 //* (b2GetLengthUnitsPerMeter() **2)
 		this.isActivelyRolling = false
 
 		this.SCALE = 0.8
@@ -103,7 +103,9 @@ export default class Puffle extends Phaser.GameObjects.Image {
 		const circle = new b2Circle(new b2Vec2(0,0), this.radius*this.SCALE)
 		b2Shape_SetCircle(this.physicsBody, circle)
 		this.setScale(this.SCALE, this.SCALE)
-		b2Shape_SetDensity(this.physicsBody, this.density * (this.SCALE**2))
+		// b2Shape_SetDensity(this.physicsBody, this.density)
+		// b2Shape_SetDensity(this.physicsBody, this.density * (this.SCALE))
+		// b2Shape_SetDensity(this.physicsBody, this.density * (this.SCALE**2))
 		b2Body_ApplyMassFromShapes(this.physicsBody)
 
 	}
