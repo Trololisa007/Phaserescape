@@ -4,7 +4,7 @@
 /* START OF COMPILED CODE */
 
 import MouseJointListener from "../components/MouseJointListener.js";
-import { b2CreateBody } from "../box2d/PhaserBox2D.js";
+import { b2Body_GetPosition, b2Body_GetRotation, b2CreateBody, b2Rot_GetAngle } from "../box2d/PhaserBox2D.js";
 import { b2DefaultBodyDef } from "../box2d/PhaserBox2D.js";
 import { b2BodyType } from "../box2d/PhaserBox2D.js";
 import { pxmVec2 } from "../box2d/PhaserBox2D.js";
@@ -28,6 +28,7 @@ import { b2Shape_SetDensity } from "../box2d/PhaserBox2D.js";
 import { b2Body_ApplyMassFromShapes } from "../box2d/PhaserBox2D.js";
 import { b2Body_GetMass } from "../box2d/PhaserBox2D.js";
 import { b2Body_SetTransform } from "../box2d/PhaserBox2D.js";
+import { mpx } from "../box2d/PhaserBox2D.js";
 
 /* END-USER-IMPORTS */
 
@@ -84,7 +85,21 @@ export default class Puffle extends Phaser.GameObjects.Image {
 		this.once(Phaser.GameObjects.Events.DESTROY, () => {
 			this.scene.events.off(Phaser.Scenes.Events.UPDATE, this.update, this);
 		});
+
+		this.puffleRotationOffset = 0
+		this.puffleAnims = this.scene.add.sprite(this.x, this.y, "PurpleSprites", "purple0001.png");
+		this.puffleAnims.play('PurpleIdle')
+		// AddSpriteToWorld(this.scene.worldId, this.puffleAnims, { bodyId: physicsBody });
+		this.scene.events.on(Phaser.Scenes.Events.POST_UPDATE, this.updatePufflePosition, this)
+		this.scene.events.once("scene-awake", () => {
+			this.scene.events.on("collect-item",this.playShinyAnim,this)
+		})
+		this.once(Phaser.Scenes.Events.DESTROY, () => { 
+			this.scene.events.off("collect-item",this.playShinyAnim,this)
+		})
 		this.updateScale()
+
+
 
 		/* END-USER-CTR-CODE */
 	}
@@ -97,12 +112,22 @@ export default class Puffle extends Phaser.GameObjects.Image {
 	scale = 0.8;
 
 	/* START-USER-CODE */
+	updatePufflePosition() {
+		const pos = b2Body_GetPosition(this.physicsBody)
+		this.puffleAnims.setPosition(mpx(pos.x), mpx(-pos.y))
+	}
+
+	playShinyAnim() {
+		this.puffleAnims.play('PurpleShiny')
+		this.puffleAnims.chain('PurpleIdle')
+	}
 
 	updateScale(scale = this.scale) {
 		this.SCALE = scale
 		const circle = new b2Circle(new b2Vec2(0,0), this.radius*this.SCALE)
 		b2Shape_SetCircle(this.physicsBody, circle)
 		this.setScale(this.SCALE, this.SCALE)
+		this.puffleAnims.setScale(this.SCALE*0.4, this.SCALE*0.4)
 		// b2Shape_SetDensity(this.physicsBody, this.density)
 		// b2Shape_SetDensity(this.physicsBody, this.density * (this.SCALE))
 		// b2Shape_SetDensity(this.physicsBody, this.density * (this.SCALE**2))
@@ -116,6 +141,10 @@ export default class Puffle extends Phaser.GameObjects.Image {
 			return
 		}
 		var vel = NaN;
+		// this.puffleAnims.setRotation(-b2Rot_GetAngle(this.physicsBody))
+		// const pos = b2Body_GetPosition(this.physicsBody)
+		// this.puffleAnims.setPosition(mpx(pos.x), mpx(-pos.y))
+		
 		// this.updateAnimationState();
 		// x = this.__body.GetPosition().x * Simulation.WORLD_RATIO;
 		// y = this.__body.GetPosition().y * Simulation.WORLD_RATIO;
@@ -139,31 +168,32 @@ export default class Puffle extends Phaser.GameObjects.Image {
 				console.log(mag)
 
 			}
-			if(leftDown && b2Body_GetAngularVelocity(bodyId) < this.MAX_ANGULAR_VELOCITY)
-			{
-			b2Body_ApplyTorque(bodyId,this.TORQUE_PER_UPDATE);
-			// this.puffleColors.scaleX = 1;
-			// this.physicsBody.scaleX = 1;
+			if(leftDown && b2Body_GetAngularVelocity(bodyId) < this.MAX_ANGULAR_VELOCITY) {
+				b2Body_ApplyTorque(bodyId,this.TORQUE_PER_UPDATE);
+				this.puffleAnims.flipX = true
+				// this.physicsBody.scaleX = 1;
 			}
-			if(rightDown && b2Body_GetAngularVelocity(bodyId) > -this.MAX_ANGULAR_VELOCITY)
-			{
-			b2Body_ApplyTorque(bodyId,-this.TORQUE_PER_UPDATE);
-			// this.puffleColors.scaleX = -1;
-			// this.physicsBody.scaleX = -1;
+			if(rightDown && b2Body_GetAngularVelocity(bodyId) > -this.MAX_ANGULAR_VELOCITY) {
+				b2Body_ApplyTorque(bodyId,-this.TORQUE_PER_UPDATE);
+				this.puffleAnims.flipX = false
+				// this.puffleColors.scaleX = -1;
+				// this.physicsBody.scaleX = -1;
 			}
+			const pRot = b2Body_GetAngularVelocity(bodyId)*2*Math.PI/180 + this.puffleRotationOffset
+			this.puffleAnims.setRotation(-pRot)
 			// this.puffleColors.rotation = this.__body.GetAngularVelocity() * 2 + this.__puffleRotationOffset;
 		}
 		else
 		{
 			this.isActivelyRolling = false;
-			// if(this.puffleColors.rotation > this.__puffleRotationOffset)
-			// {
-			// this.puffleColors.rotation -= 2;
-			// }
-			// if(this.puffleColors.rotation < this.__puffleRotationOffset)
-			// {
-			// this.puffleColors.rotation += 2;
-			// }
+			if(this.puffleAnims.rotation > this.puffleRotationOffset) {
+				this.puffleAnims.setAngle(this.puffleAnims.angle-2)
+				// this.puffleAnims.rotation -= 2;
+			}
+			if(this.puffleAnims.rotation < this.puffleRotationOffset) {
+				this.puffleAnims.setAngle(this.puffleAnims.angle+2)
+			// this.puffleAnims.rotation += 2;
+			}
 			const linear = b2Body_GetLinearVelocity(bodyId)
 			vel = Math.max(0.5,Math.min(1,Math.min(Math.abs(b2Body_GetAngularVelocity(bodyId)),Math.abs(Math.hypot(linear.x, linear.y)))));
 			b2Body_SetAngularVelocity(bodyId, b2Body_GetAngularVelocity(bodyId) * vel)

@@ -68,6 +68,7 @@ export default class oberrySingular extends Phaser.GameObjects.Sprite {
 
 				if (this && !this.hasTriggered) {
 					this.hasTriggered = true;
+					this.scene.events.emit("collect-item")
 					this.play({"key":"bling","frameRate":45,"repeat":0,"hideOnComplete":true})
 					this.scene.sound.play("oberrysingular")
 				}

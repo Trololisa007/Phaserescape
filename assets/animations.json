@@ -4319,6 +4319,2675 @@
             "repeatDelay": 2000,
             "showOnStart": true,
             "randomFrame": false
+        },
+        {
+            "key": "pufflepurple",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0001.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0002.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0003.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0004.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0005.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0006.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0007.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0008.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0009.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0010.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0011.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0012.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0013.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0014.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0015.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0016.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0017.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0018.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0019.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0020.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0021.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0022.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0023.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0024.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0025.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0026.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0027.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0028.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0029.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0030.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0031.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0032.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0033.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0034.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0035.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0036.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0037.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0038.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0039.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0040.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0041.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0042.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0043.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0044.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0045.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0046.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0047.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0048.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0049.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0050.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0051.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0052.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0053.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0054.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0055.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0056.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0057.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0058.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0059.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0060.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0061.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0062.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0063.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0064.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0065.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0066.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0067.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0068.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0069.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0070.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0071.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0072.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0073.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0074.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0075.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0076.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0077.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0078.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0079.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0080.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0081.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0082.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0083.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0084.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0085.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0086.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0087.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0088.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0089.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0090.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0091.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0092.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0093.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0094.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0095.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0096.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0097.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0098.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0099.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0100.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0101.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0102.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0103.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0104.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0105.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0106.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0107.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0108.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0109.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0110.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0111.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0112.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0113.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0114.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0115.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0116.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0117.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0118.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0119.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0120.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0121.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0122.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0123.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0124.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0125.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0126.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0127.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0128.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0129.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0130.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0131.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0132.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0133.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0134.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0135.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0136.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0137.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0138.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0139.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0140.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0141.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0142.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0143.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0144.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0145.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0146.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0147.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0148.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0149.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0150.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0151.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0152.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0153.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0154.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0155.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0156.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0157.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0158.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0159.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0160.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0161.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0162.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0163.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0164.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0165.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0166.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0167.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0168.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0169.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0170.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0171.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0172.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0173.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0174.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0175.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0176.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0177.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0178.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0179.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0180.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0181.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0182.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0183.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0184.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0185.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0186.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0187.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0188.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0189.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0190.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0191.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0192.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0193.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0194.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0195.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0196.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0197.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0198.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0199.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0200.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0201.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0202.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0203.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0204.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0205.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0206.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0207.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0208.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0209.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0210.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0211.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0212.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0213.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0214.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0215.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0216.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0217.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0218.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0219.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0220.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0221.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0222.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0223.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0224.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0225.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0226.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0227.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0228.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0229.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0230.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0231.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0232.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0233.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 45,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "PurpleIdle",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0001.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0002.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0003.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0004.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0005.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0006.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0007.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0008.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0009.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0010.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0011.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0012.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0013.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0014.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0015.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0016.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0017.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0018.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0019.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0020.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0021.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0022.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0023.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0024.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0025.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0026.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0027.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0028.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0029.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0030.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0031.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0032.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0033.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0034.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0035.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0036.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0037.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0038.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0039.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0040.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0041.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0042.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0043.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0044.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0045.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0046.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0047.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0048.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0049.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0050.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0051.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0052.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0053.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0054.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0055.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0056.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0057.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0058.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0059.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0060.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0061.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0062.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0063.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0064.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0065.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0066.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0067.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0068.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0069.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0070.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0071.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0072.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0073.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0074.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0075.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0076.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0077.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0078.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0079.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0080.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0081.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0082.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0083.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0084.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0085.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0086.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0087.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0088.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0089.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0090.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0091.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0092.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0093.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0094.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0095.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0096.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0097.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0098.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0099.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0100.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0101.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0102.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0103.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0104.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0105.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0106.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0107.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0108.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0109.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0110.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0111.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0112.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0113.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0114.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0115.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0116.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0117.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0118.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0119.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0120.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0121.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0122.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0123.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0124.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0125.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0126.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0127.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0128.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0129.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0130.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0131.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0132.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0133.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0134.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0135.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0136.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0137.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0138.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0139.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0140.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0141.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0142.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0143.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0144.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0145.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0146.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0147.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0148.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0149.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0150.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0151.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0152.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0153.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0154.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0155.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0156.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0157.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0158.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0159.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0160.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0161.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0162.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0163.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0164.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0165.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0166.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0167.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0168.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0169.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0170.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0171.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0172.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0173.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0174.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0175.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0176.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0177.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0178.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0179.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0180.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0181.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0182.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0183.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0184.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0185.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0186.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0187.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0188.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 45,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "PurpleShiny",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0215.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0216.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0217.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0218.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0219.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0220.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0221.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0222.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0223.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0224.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0225.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0226.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0227.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0228.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0229.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0230.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0231.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0232.png",
+                    "duration": 0,
+                    "keyframe": false
+                },
+                {
+                    "key": "PurpleSprites",
+                    "frame": "purple0233.png",
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 45,
+            "skipMissedFrames": true,
+            "randomFrame": false
         }
     ],
     "globalTimeScale": 1,

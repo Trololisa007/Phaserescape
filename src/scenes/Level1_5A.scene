@@ -642,11 +642,11 @@
                     "label": "ground_29",
                     "material": "wall",
                     "x": -45,
-                    "y": 465,
+                    "y": 347,
                     "scaleX": 1,
                     "scaleY": 1,
                     "angle": 90,
-                    "width": 1090,
+                    "width": 1248,
                     "height": 89
                 },
                 {
@@ -740,6 +740,29 @@
                     "angle": -102,
                     "width": 1090,
                     "height": 89
+                },
+                {
+                    "prefabId": "60bc0dd5-7d24-4147-aeec-75ebe12bbd8e",
+                    "id": "88722b2b-7b76-448f-b793-c939e2339f4d",
+                    "unlock": [
+                        "x",
+                        "y",
+                        "width",
+                        "height",
+                        "angle",
+                        "scaleX",
+                        "scaleY",
+                        "material"
+                    ],
+                    "label": "ground_30",
+                    "material": "wall",
+                    "x": 770,
+                    "y": -310,
+                    "scaleX": 1,
+                    "scaleY": 1,
+                    "angle": 0,
+                    "width": 1722,
+                    "height": 95
                 }
             ]
         },
@@ -751,7 +774,7 @@
                 "y"
             ],
             "label": "gate",
-            "x": 1355,
+            "x": 1356,
             "y": 759
         },
         {
@@ -835,7 +858,9 @@
                 "key": "exitOver"
             },
             "x": 1405,
-            "y": 689
+            "y": 682,
+            "scaleX": 0.9195768513540946,
+            "scaleY": 0.9195768513540946
         },
         {
             "type": "Image",

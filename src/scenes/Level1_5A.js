@@ -248,7 +248,7 @@ export default class Level1_5A extends Phaser.Scene {
 		layer_1.add(ground_28);
 
 		// ground_29
-		const ground_29 = new Ground(this, -45, 465, 1090, 89);
+		const ground_29 = new Ground(this, -45, 347, 1248, 89);
 		ground_29.scaleX = 1;
 		ground_29.scaleY = 1;
 		ground_29.angle = 90;
@@ -282,8 +282,15 @@ export default class Level1_5A extends Phaser.Scene {
 		ground_35.angle = -102;
 		layer_1.add(ground_35);
 
+		// ground_30
+		const ground_30 = new Ground(this, 770, -310, 1722, 95);
+		ground_30.scaleX = 1;
+		ground_30.scaleY = 1;
+		ground_30.angle = 0;
+		layer_1.add(ground_30);
+
 		// gate
-		const gate = new Gate(this, 1355, 759);
+		const gate = new Gate(this, 1356, 759);
 		this.add.existing(gate);
 
 		// puffle
@@ -313,7 +320,9 @@ export default class Level1_5A extends Phaser.Scene {
 		this.add.existing(ice);
 
 		// exitOver_1
-		this.add.image(1405, 689, "exitOver");
+		const exitOver_1 = this.add.image(1405, 682, "exitOver");
+		exitOver_1.scaleX = 0.9195768513540946;
+		exitOver_1.scaleY = 0.9195768513540946;
 
 		// level5FG
 		const level5FG = this.add.image(0, 0, "Level5FG");
@@ -345,6 +354,9 @@ export default class Level1_5A extends Phaser.Scene {
 
 		// ground_35 (prefab fields)
 		ground_35.material = "wall";
+
+		// ground_30 (prefab fields)
+		ground_30.material = "wall";
 
 		// puffle (prefab fields)
 		puffle.scale = 0.6;

@@ -177,9 +177,24 @@
                 "key": "Level1Reverse"
             },
             {
+                "url": "assets/images/Level1ReverseBG.png",
+                "type": "image",
+                "key": "Level1ReverseBG"
+            },
+            {
                 "url": "assets/gShapes/Level1ReverseChallengeGround.png",
                 "type": "image",
                 "key": "Level1ReverseChallengeGround"
+            },
+            {
+                "url": "assets/images/Level1ReverseFG.png",
+                "type": "image",
+                "key": "Level1ReverseFG"
+            },
+            {
+                "url": "assets/images/Level1ReverseGND.png",
+                "type": "image",
+                "key": "Level1ReverseGND"
             },
             {
                 "url": "assets/gShapes/Level1ReverseGround.png",

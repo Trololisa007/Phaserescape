@@ -25,7 +25,13 @@ export default class Exit extends Phaser.GameObjects.Container {
 		this.restart = restart;
 
 		/* START-USER-CTR-CODE */
-		this.restart.on("pointerup", () => {this.scene.scene.start("LevelSelect")})
+		this.isPressed = false
+		this.restart.on('pointerout', () => { this.isPressed = false });
+		this.restart.on('pointerdown', () => { this.isPressed = true });
+		this.restart.on("pointerup", () => {
+			if (!this.isPressed){return}
+			this.isPressed=false
+			this.scene.scene.start("LevelSelect")})
 		/* END-USER-CTR-CODE */
 	}
 

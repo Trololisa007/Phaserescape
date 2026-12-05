@@ -310,6 +310,28 @@
             },
             "x": 311,
             "y": 586
+        },
+        {
+            "type": "Image",
+            "id": "c4f650db-37d2-4354-b692-d2fa1505fa0e",
+            "label": "Level1-1A_2",
+            "components": [
+                "InteractiveObject",
+                "PointerHandler",
+                "goToLevel",
+                "ButtonAnimator",
+                "SceneLoader"
+            ],
+            "ButtonAnimator.texOver": "buttonW1Top2.png",
+            "ButtonAnimator.texOut": "buttonW1Top1.png",
+            "ButtonAnimator.texOn": "buttonW1Top3.png",
+            "SceneLoader.sceneKey": "Level1_2A",
+            "texture": {
+                "key": "buttons",
+                "frame": "buttonW1Top1.png"
+            },
+            "x": 614,
+            "y": 505
         }
     ],
     "plainObjects": [],

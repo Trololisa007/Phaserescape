@@ -73,7 +73,7 @@ export default class Gate extends Phaser.GameObjects.Sprite {
 		// play bling above all foreground sprites
 		const bling = this.scene.add.sprite(this.x, this.y)
 		bling.setDepth(9999)
-		bling.play({"key":"bling","frameRate":90,"repeat":0,"hideOnComplete":true});
+		bling.play({"key":"bling","frameRate":45,"repeat":0,"hideOnComplete":true});
 
 	}
 

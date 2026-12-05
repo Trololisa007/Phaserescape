@@ -20,9 +20,7 @@
             "components": [
                 "MouseJointListener"
             ],
-            "hitArea.shape": "RECTANGLE",
-            "hitArea.width": 146,
-            "hitArea.height": 25,
+            "hitArea.shape": "PIXEL_PERFECT",
             "texture": {
                 "key": "rampMid"
             },

@@ -25,7 +25,13 @@ export default class Restart extends Phaser.GameObjects.Container {
 		this.restart = restart;
 
 		/* START-USER-CTR-CODE */
-		this.restart.on("pointerup", () => {this.scene.scene.restart()})
+		this.isPressed = false
+		this.restart.on('pointerout', () => { this.isPressed = false });
+		this.restart.on('pointerdown', () => { this.isPressed = true });
+		this.restart.on("pointerup", () => {
+			if (!this.isPressed) {return}
+			this.isPressed = false
+			this.scene.scene.restart()})
 		/* END-USER-CTR-CODE */
 	}
 

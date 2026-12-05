@@ -20,6 +20,10 @@ export default class SceneLoader extends UserComponent {
 		this.gameObject.scene.events.once(Phaser.Scenes.Events.REMOVED_FROM_SCENE, () => { 
 			this.gameObject.off("pointerup", this.lazyLoad, this)
 		})
+		
+		this.isPressed = false
+		this.gameObject.on('pointerout', () => { this.isPressed = false });
+		this.gameObject.on('pointerdown', () => { this.isPressed = true });
 		/* END-USER-CTR-CODE */
 	}
 
@@ -32,13 +36,9 @@ export default class SceneLoader extends UserComponent {
 	sceneKey = "";
 
 	/* START-USER-CODE */
-
-	start() {		
-		
-	}
-	/* END-USER-CODE */
-
 	async lazyLoad() {
+		if (!this.isPressed) {return}
+		this.isPressed = false
 		let sceneKey = this.sceneKey
 		// start scene if already loaded. if not, load and then start.
 		if (!this.gameObject.scene.scene.get(sceneKey)) {
@@ -48,6 +48,14 @@ export default class SceneLoader extends UserComponent {
 		}
 		this.gameObject.scene.scene.start(sceneKey);
 	}
+
+	
+	start() {		
+		
+	}
+	/* END-USER-CODE */
+
+	
 }
 
 /* END OF COMPILED CODE */

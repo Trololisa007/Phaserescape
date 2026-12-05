@@ -4,7 +4,7 @@
 /* START OF COMPILED CODE */
 
 import MouseJointListener from "../components/MouseJointListener.js";
-import { b2CreateBody } from "../box2d/PhaserBox2D.js";
+import { b2Body_GetTransform, b2Body_SetTransform, b2CreateBody, b2MakeRot, b2Rot } from "../box2d/PhaserBox2D.js";
 import { b2DefaultBodyDef } from "../box2d/PhaserBox2D.js";
 import { b2BodyType } from "../box2d/PhaserBox2D.js";
 import { pxmVec2 } from "../box2d/PhaserBox2D.js";
@@ -17,6 +17,7 @@ import { b2MakeBox } from "../box2d/PhaserBox2D.js";
 /* START-USER-IMPORTS */
 import { b2DefaultRevoluteJointDef } from "../box2d/PhaserBox2D.js";
 import { b2CreateRevoluteJoint } from "../box2d/PhaserBox2D.js";
+// import { b2MakeRot } from "../box2d/PhaserBox2D.js";
 
 /* END-USER-IMPORTS */
 
@@ -25,7 +26,7 @@ export default class Ramp extends Phaser.GameObjects.Image {
 	constructor(scene, x, y, texture, frame, xargs) {
 		super(scene, x ?? 0, y ?? 0, texture || "rampMid", frame);
 
-		this.setInteractive(new Phaser.Geom.Rectangle(0, 0, 146, 25), Phaser.Geom.Rectangle.Contains);
+		this.setInteractive(this.scene.input.makePixelPerfect());
 		this.scaleX = 1.0749031453417137;
 		this.scaleY = 1.0433343833098792;
 
@@ -58,6 +59,11 @@ export default class Ramp extends Phaser.GameObjects.Image {
 
 		/* START-USER-CTR-CODE */
 		this.scene.events.once("scene-awake", this.createJoint, this);
+		// this.once(Phaser.Scenes.Events.PRE_UPDATE, () => {
+			
+
+		// })
+		
 
 		/* END-USER-CTR-CODE */
 	}
@@ -77,10 +83,13 @@ export default class Ramp extends Phaser.GameObjects.Image {
 
 	createJoint() {
 		/* START-USER-CTR-CODE */
+		const pos = b2Body_GetTransform(this.physicsBody)
+		b2Body_SetTransform(this.physicsBody, pos.p, b2MakeRot(Phaser.Math.DegToRad(this.angle)))
+
 		const jointDef = b2DefaultRevoluteJointDef();
 		jointDef.bodyIdA = this.physicsBody;
 		jointDef.bodyIdB = this.jointBody;
-		jointDef.localAnchorA = { x: 1, y: 0 };
+		jointDef.localAnchorA = { x: 1.1, y: 0 };
 		jointDef.localAnchorB = { x: 0, y: 0 };
 		// jointDef.collideConnected = false;
 		jointDef.maxMotorTorque = 1000
@@ -90,6 +99,7 @@ export default class Ramp extends Phaser.GameObjects.Image {
 		// jointDef.enableSpring = true
 		const jointId = b2CreateRevoluteJoint(this.scene.worldId, jointDef)
 		this.jointId = jointId
+		
 
 
 		/* END-USER-CTR-CODE */
