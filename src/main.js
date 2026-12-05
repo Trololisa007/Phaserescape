@@ -6,6 +6,7 @@ window.addEventListener('load', function () {
 		width: 1520,
 		height: 960,
 		type: Phaser.AUTO,
+		title: "Pufflescap",
         backgroundColor: "#242424",
 		scale: {
 			mode: Phaser.Scale.FIT,
